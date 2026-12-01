@@ -1,0 +1,13 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Local helper & temporary files
+start-server.bat
+assets/PANDUAN_MEDIA.txt
+*.log
+*.tmp
+

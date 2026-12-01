@@ -1,0 +1,1567 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harim Apriana, S.IP. — Data &amp; Research Analyst</title>
+  <meta name="description" content="Portofolio Harim Apriana - Lulusan S1 Ilmu Politik Universitas Brawijaya dengan spesialisasi Analisis Data, Riset Kuantitatif, dan Otomasi Alur Kerja.">
+  <meta name="author" content="Harim Apriana">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Harim Apriana, S.IP. — Data &amp; Research Analyst">
+  <meta property="og:description" content="Portofolio Harim Apriana — Analisis Data SDM, Riset Kuantitatif, dan Otomasi Alur Kerja.">
+  <meta property="og:image" content="foto-profil.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Inline Editorial Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2318181B'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='34' font-weight='600' fill='%23F7F5F0'%3EH%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts: Newsreader (Editorial Serif) & Plus Jakarta Sans (Humanist Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            serif: ['"Newsreader"', 'Georgia', 'serif'],
+          },
+          colors: {
+            paper: '#F7F5F0',
+            tinted: '#EFECE6',
+            ink: '#18181B',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Font Awesome 6 Icons via CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <style>
+    body {
+      background-color: #F7F5F0;
+      color: #18181B;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .editorial-card {
+      background: #FFFFFF;
+      border: 1px solid rgba(214, 211, 204, 0.85);
+      border-radius: 1.25rem;
+      transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1),
+                  box-shadow 320ms cubic-bezier(0.16, 1, 0.3, 1),
+                  border-color 300ms ease;
+    }
+    .editorial-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 36px -14px rgba(24, 24, 27, 0.08);
+      border-color: rgba(29, 78, 216, 0.3);
+    }
+
+    .media-frame {
+      position: relative;
+      overflow: hidden;
+      border-radius: 1rem;
+      background-color: #111827;
+      border: 1px solid rgba(214, 211, 204, 0.8);
+    }
+
+    @keyframes toastSlideIn {
+      from { transform: translateY(-100%) scale(0.96); opacity: 0; }
+      to { transform: translateY(0) scale(1); opacity: 1; }
+    }
+    .toast-animate {
+      animation: toastSlideIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+  </style>
+</head>
+
+<body class="min-h-screen antialiased selection:bg-blue-700 selection:text-white">
+
+  <!-- Toast Notification Container -->
+  <div id="toastContainer" class="fixed top-20 right-4 sm:right-8 z-50 pointer-events-none flex flex-col gap-2"></div>
+
+  <!-- ========================================================================= -->
+  <!-- 1. NAVIGATION BAR                                                         -->
+  <!-- ========================================================================= -->
+  <header class="sticky top-0 z-40 w-full bg-[#F7F5F0]/85 backdrop-blur-md border-b border-stone-200/90">
+    <div class="w-full max-w-[1600px] mx-auto px-5 sm:px-8 lg:px-12 xl:px-16 h-16 flex items-center justify-between gap-6">
+
+      <a href="#hero" class="flex items-center gap-3 group shrink-0">
+        <div class="w-8 h-8 rounded-full bg-zinc-900 text-[#F7F5F0] flex items-center justify-center font-serif italic font-medium text-base group-hover:bg-blue-700 transition-colors">
+          H
+        </div>
+        <div class="flex flex-col">
+          <span class="font-semibold text-sm tracking-tight text-zinc-900 group-hover:text-blue-700 transition-colors">
+            Harim Apriana, S.IP.
+          </span>
+          <span class="hidden sm:inline-block text-[11px] text-zinc-500">
+            Analisis Data &amp; Riset Kuantitatif
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-[13px] font-medium text-zinc-600">
+        <a href="#hero" class="hover:text-zinc-950 transition-colors">Profil</a>
+        <a href="#projects-showcase" class="hover:text-zinc-950 transition-colors">Portofolio</a>
+        <a href="#experience" class="hover:text-zinc-950 transition-colors">Pengalaman</a>
+        <a href="#skills" class="hover:text-zinc-950 transition-colors">Keahlian</a>
+        <a href="#education" class="hover:text-zinc-950 transition-colors">Sertifikat</a>
+        <a href="#behind-the-scenes" class="hover:text-zinc-950 transition-colors">Dokumentasi</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- ========================================================================= -->
+  <!-- MAIN CONTENT                                                              -->
+  <!-- ========================================================================= -->
+  <main class="w-full max-w-[1600px] mx-auto px-5 sm:px-8 lg:px-12 xl:px-16 pt-8 sm:pt-10 pb-16 space-y-16 sm:space-y-20">
+
+    <!-- ======================================================================= -->
+    <!-- SECTION 1: EDITORIAL HERO & PORTRAIT                                    -->
+    <!-- ======================================================================= -->
+    <section id="hero" class="scroll-mt-24 lg:min-h-[calc(100vh-5.5rem)] flex flex-col justify-between gap-10">
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+
+        <!-- Left Editorial Intro (7 Columns) -->
+        <div class="lg:col-span-7 space-y-6">
+
+          <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-zinc-600">
+            <span class="inline-flex items-center gap-2 font-medium text-emerald-800 bg-emerald-50/90 border border-emerald-200/80 px-3 py-1 rounded-full">
+              <span class="relative flex h-2 w-2">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-600"></span>
+              </span>
+              Terbuka untuk peluang Full-time &amp; Kontrak
+            </span>
+            <span class="text-stone-400 hidden sm:inline">&bull;</span>
+            <span class="inline-flex items-center gap-1.5 text-zinc-500">
+              <i class="fa-regular fa-clock text-zinc-400"></i>
+              <span id="liveClockWIB">10:00:00 WIB</span>
+            </span>
+          </div>
+
+          <h1 class="font-serif text-[clamp(2.1rem,3.6vw,3.35rem)] font-medium text-zinc-900 tracking-tight leading-[1.12]">
+            Mengolah data mentah menjadi <em class="italic text-blue-700 font-normal">sistem yang rapi</em> dan keputusan berbasis bukti.
+          </h1>
+
+          <div class="text-sm sm:text-[15px] text-zinc-600 leading-relaxed space-y-3 max-w-[62ch]">
+            <p>
+              Saya <strong class="text-zinc-900 font-semibold">Harim Apriana</strong>, lulusan S1 Ilmu Politik Universitas Brawijaya (IPK 3.60/4.00) dengan fokus di <strong class="text-zinc-900 font-semibold">Analisis Data</strong>, <strong class="text-zinc-900 font-semibold">Riset Kuantitatif</strong>, dan <strong class="text-zinc-900 font-semibold">Otomasi Alur Kerja</strong>.
+            </p>
+            <p>
+              Berpengalaman menangani siklus data dari hulu ke hilir: mulai dari merancang instrumen survei lapangan, analisis statistik dengan <strong class="text-zinc-900 font-semibold">IBM SPSS</strong>, perancangan dashboard <strong class="text-zinc-900 font-semibold">Microsoft Excel</strong>, hingga membangun sistem web berbasis <strong class="text-zinc-900 font-semibold">Google Apps Script</strong> yang mengelola lebih dari 500 data kepegawaian.
+            </p>
+          </div>
+
+          <!-- Contact Actions -->
+          <div class="pt-2 flex flex-wrap items-center gap-3">
+            <a href="https://wa.me/6281344590810" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold text-white bg-emerald-700 hover:bg-emerald-800 shadow-sm transition-all active:scale-95">
+              <i class="fa-brands fa-whatsapp text-base"></i>
+              <span>Hubungi via WhatsApp</span>
+            </a>
+
+            <button onclick="copyEmailToClipboard()"
+                    class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold text-zinc-800 bg-white hover:bg-stone-100 border border-stone-300/90 transition-all active:scale-95">
+              <i class="fa-regular fa-copy text-blue-700"></i>
+              <span>Salin Email</span>
+            </button>
+
+            <a href="https://linkedin.com/in/harimapriana" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium text-zinc-700 hover:text-blue-700 hover:bg-white border border-transparent hover:border-stone-300/80 transition-all">
+              <i class="fa-brands fa-linkedin text-blue-700 text-base"></i>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Right Portrait Frame (5 Columns, Zoom-Balanced Max Width) -->
+        <div class="lg:col-span-5">
+          <div class="bg-white p-3 sm:p-4 rounded-3xl border border-stone-200/90 shadow-sm max-w-[440px] w-full mx-auto lg:ml-auto">
+            <div class="relative aspect-[4/4.3] w-full rounded-2xl overflow-hidden bg-stone-100">
+              <img id="userProfileImg"
+                   src="foto-profil.jpg"
+                   alt="Harim Apriana"
+                   class="w-full h-full object-cover object-top"
+                   onerror="handleProfileFallback(this)" />
+              <div id="profileDefaultAvatar" class="hidden absolute inset-0 flex flex-col items-center justify-center bg-zinc-900 text-white p-4 text-center">
+                <span class="font-serif italic text-5xl">HA</span>
+                <span class="text-xs text-stone-300 mt-1">Harim Apriana, S.IP.</span>
+              </div>
+            </div>
+            <div class="pt-3.5 pb-1 px-1 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-xs font-semibold text-zinc-900">Harim Apriana, S.IP.</div>
+                <div class="text-xs text-zinc-500">Ilmu Politik — Universitas Brawijaya</div>
+              </div>
+              <span class="text-xs font-semibold text-blue-800 bg-blue-50 px-3 py-1 rounded-full border border-blue-200/80 shrink-0">
+                IPK 3.60 / 4.00
+              </span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Architectural 4-Column Impact Strip (Clean Hairline Dividers, Not Boxes) -->
+      <div id="key-metrics" class="border-y border-stone-300/80 py-7 grid grid-cols-2 lg:grid-cols-4 gap-y-6 lg:gap-y-0 lg:divide-x divide-stone-300/70">
+
+        <div class="pr-4 lg:pr-6 space-y-1">
+          <div class="font-serif text-4xl sm:text-[42px] font-medium text-blue-700 leading-none">500+</div>
+          <div class="text-xs sm:text-sm font-semibold text-zinc-900 pt-1">Data Pegawai Terotomasi</div>
+          <p class="text-xs text-zinc-600 leading-relaxed">
+            Pengelolaan terpusat Jabatan Fungsional BKT Kemenhub via sistem web &amp; Google Sheets.
+          </p>
+        </div>
+
+        <div class="pl-4 lg:px-6 space-y-1">
+          <div class="font-serif text-4xl sm:text-[42px] font-medium text-emerald-700 leading-none">95%</div>
+          <div class="text-xs sm:text-sm font-semibold text-zinc-900 pt-1">Waktu Pencarian Dipangkas</div>
+          <p class="text-xs text-zinc-600 leading-relaxed">
+            Dari pencarian manual berjam-jam menjadi hitungan detik lewat relasi NIP master.
+          </p>
+        </div>
+
+        <div class="pr-4 lg:px-6 space-y-1">
+          <div class="font-serif text-4xl sm:text-[42px] font-medium text-zinc-900 leading-none">90%</div>
+          <div class="text-xs sm:text-sm font-semibold text-zinc-900 pt-1">Penurunan Human Error</div>
+          <p class="text-xs text-zinc-600 leading-relaxed">
+            Mencegah duplikasi data dan kesalahan pelantikan lewat validasi operasi CRUD.
+          </p>
+        </div>
+
+        <div class="pl-4 lg:pl-6 space-y-1">
+          <div class="font-serif text-4xl sm:text-[42px] font-medium text-blue-700 leading-none">250+</div>
+          <div class="text-xs sm:text-sm font-semibold text-zinc-900 pt-1">Responden Survei Dikelola</div>
+          <p class="text-xs text-zinc-600 leading-relaxed">
+            Penarikan sampel probabilitas terstruktur (Kish Grid &amp; Multistage Sampling).
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- SECTION 2: PORTOFOLIO & DEMO HASIL KERJA (DARK STUDIO + LIGHT SPLIT)    -->
+    <!-- ======================================================================= -->
+    <section id="projects-showcase" class="scroll-mt-24 space-y-8">
+
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+        <div>
+          <p class="text-xs font-semibold text-blue-700 mb-1">Portofolio Pilihan</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-zinc-900 tracking-tight">
+            Karya &amp; Demo Hasil Kerja
+          </h2>
+        </div>
+        <p class="text-xs sm:text-sm text-zinc-600 max-w-md">
+          Cuplikan video langsung dari sistem dan proyek riset yang telah dibangun dan dijalankan di lapangan.
+        </p>
+      </div>
+
+      <!-- Flagship Dark Studio Feature: Web SIJF -->
+      <div class="bg-[#14181F] text-white rounded-3xl p-6 sm:p-9 lg:p-10 shadow-lg border border-zinc-800 space-y-7">
+
+        <div class="flex flex-wrap items-center justify-between gap-4 border-b border-zinc-800 pb-5">
+          <div>
+            <span class="text-xs font-medium text-blue-300">Proyek Utama &bull; Badan Kebijakan Transportasi Kemenhub RI</span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-medium text-white mt-1">
+              Web Sistem Informasi Jabatan Fungsional (SIJF)
+            </h3>
+          </div>
+          <img src="assets/logo-bkt.png" alt="BKT Kemenhub" class="h-8 w-auto object-contain bg-white/95 rounded-lg p-1" onerror="this.style.display='none'" />
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-9 items-center">
+
+          <!-- Left Video (7 Columns) -->
+          <div class="lg:col-span-7 space-y-2.5">
+            <div class="relative aspect-video w-full rounded-2xl overflow-hidden bg-black border border-zinc-700/80 shadow-xl">
+              <video id="inlineVideoPlayer" autoplay muted loop playsinline controls preload="auto" class="w-full h-full object-contain">
+                <source src="demo-web-bkt.mp4" type="video/mp4">
+              </video>
+
+              <button id="videoSoundBtn" onclick="toggleInlineVideoSound()"
+                      class="absolute bottom-3 right-3 px-3 py-1.5 rounded-full bg-zinc-900/85 hover:bg-zinc-900 text-white text-xs font-medium backdrop-blur-md border border-zinc-700 flex items-center gap-1.5 transition-all shadow-md z-10"
+                      title="Klik untuk menyalakan/mematikan suara video">
+                <i id="videoSoundIcon" class="fa-solid fa-volume-xmark text-amber-400"></i>
+                <span id="videoSoundText">Bisu (Klik Suara)</span>
+              </button>
+
+              <div id="inlineVideoFallbackNotice" class="hidden absolute inset-0 bg-zinc-900/95 flex flex-col items-center justify-center p-6 text-center text-white space-y-2">
+                <i class="fa-solid fa-film text-3xl text-blue-400"></i>
+                <div class="text-xs font-semibold">Video Demo Web SIJF</div>
+                <p class="text-xs text-zinc-300">Silakan muat ulang halaman jika pemutar video belum tampil.</p>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between text-xs text-zinc-400 px-1">
+              <span class="flex items-center gap-2 text-emerald-400 font-medium">
+                <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                Demo sistem berjalan otomatis
+              </span>
+              <span>Google Apps Script &amp; Google Sheets</span>
+            </div>
+          </div>
+
+          <!-- Right Narrative (5 Columns) -->
+          <div class="lg:col-span-5 space-y-5">
+            <p class="text-sm text-zinc-300 leading-relaxed">
+              Aplikasi internal berbasis web yang dibangun dari nol menggunakan <strong class="text-white font-semibold">HTML, CSS, JavaScript, Google Apps Script</strong>, dan Google Sheets untuk menyatukan dan mengelola 500+ data pegawai Jabatan Fungsional secara terpusat.
+            </p>
+
+            <div class="divide-y divide-zinc-800 border-y border-zinc-800 text-xs">
+              <div class="py-3 flex items-center justify-between gap-2">
+                <span class="text-zinc-400">Efisiensi Pencarian Data</span>
+                <span class="font-semibold text-blue-300 text-sm">Pangkas 95% Waktu</span>
+              </div>
+              <div class="py-3 flex items-center justify-between gap-2">
+                <span class="text-zinc-400">Penurunan Human Error</span>
+                <span class="font-semibold text-emerald-300 text-sm">Turun 90% (Logika CRUD)</span>
+              </div>
+              <div class="py-3 flex items-center justify-between gap-2">
+                <span class="text-zinc-400">Laporan Bahan Paparan</span>
+                <span class="font-semibold text-white text-sm">Otomasi PDF Instan</span>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-2 text-xs">
+              <span class="px-3 py-1 rounded-full bg-zinc-800 text-zinc-200 border border-zinc-700">Google Apps Script</span>
+              <span class="px-3 py-1 rounded-full bg-zinc-800 text-zinc-200 border border-zinc-700">CRUD &amp; Triggers</span>
+              <span class="px-3 py-1 rounded-full bg-zinc-800 text-zinc-200 border border-zinc-700">Relasi Data NIP</span>
+              <span class="px-3 py-1 rounded-full bg-zinc-800 text-zinc-200 border border-zinc-700">UAT Internal</span>
+            </div>
+
+            <div class="pt-1">
+              <button onclick="openProjectModal('proj-bkt-web')"
+                      class="w-full py-2.5 px-4 rounded-full text-xs sm:text-sm font-semibold text-zinc-900 bg-white hover:bg-blue-50 transition-all flex items-center justify-center gap-2">
+                <span>Baca Studi Kasus Lengkap</span>
+                <i class="fa-solid fa-arrow-right text-xs"></i>
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Companion 2-Column Video Demos -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+
+        <!-- Proyek 2: Dashboard Excel JF 3 Lapis -->
+        <article class="editorial-card p-5 sm:p-6 flex flex-col justify-between space-y-5">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2 text-xs">
+              <span class="font-semibold text-blue-700">Visualisasi &amp; Analisis Kesenjangan SDM</span>
+              <span class="text-zinc-500">BKT Kemenhub RI</span>
+            </div>
+
+            <div class="media-frame aspect-video w-full relative">
+              <video id="excelVideoPlayer" autoplay muted loop playsinline controls preload="auto" class="w-full h-full object-contain"
+                     onerror="handleExcelVideoError()" onloadeddata="handleExcelVideoLoaded()" oncanplay="handleExcelVideoLoaded()" onplaying="handleExcelVideoLoaded()">
+                <source src="demo-excel-bkt.mp4" type="video/mp4">
+              </video>
+
+              <button id="excelSoundBtn" onclick="toggleExcelVideoSound()"
+                      class="absolute bottom-3 right-3 px-3 py-1.5 rounded-full bg-zinc-900/85 hover:bg-zinc-900 text-white text-xs font-medium backdrop-blur-md border border-zinc-700 flex items-center gap-1.5 transition-all shadow-md z-10"
+                      title="Klik untuk menyalakan/mematikan suara video">
+                <i id="excelSoundIcon" class="fa-solid fa-volume-xmark text-amber-400"></i>
+                <span id="excelSoundText">Bisu (Klik Suara)</span>
+              </button>
+
+              <div id="excelVideoFallbackNotice" class="hidden absolute inset-0 bg-zinc-900/95 flex flex-col items-center justify-center p-5 text-center text-white space-y-2 z-20">
+                <i class="fa-solid fa-file-video text-2xl text-blue-400"></i>
+                <div class="text-xs font-semibold">Demo Dashboard Excel JF</div>
+                <div class="text-xs text-zinc-300">Arsitektur 3 lapis &amp; analisis kesenjangan SDM</div>
+              </div>
+            </div>
+
+            <div class="space-y-2">
+              <h3 class="font-serif text-xl sm:text-2xl font-medium text-zinc-900 leading-snug">
+                Dashboard Excel JF Arsitektur Tiga Lapis
+              </h3>
+              <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+                Pemetaan kebutuhan formasi dan rasio keterpenuhan SDM secara real-time melalui Raw Data terstandardisasi, Pivot Engine, serta Slicer lintas unit kerja.
+              </p>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-stone-200/80 flex items-center justify-between text-xs">
+            <span class="text-zinc-500">COUNTIFS &bull; GETPIVOTDATA &bull; Slicer</span>
+            <button onclick="openProjectModal('proj-bkt-excel')" class="font-semibold text-blue-700 hover:text-blue-800 inline-flex items-center gap-1">
+              <span>Detail Kasus</span>
+              <i class="fa-solid fa-arrow-right text-[11px]"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Proyek 3: Project : Survei Opini Publik -->
+        <article class="editorial-card p-5 sm:p-6 flex flex-col justify-between space-y-5">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2 text-xs">
+              <span class="font-semibold text-blue-700">Riset Kuantitatif &amp; Opini Publik</span>
+              <span class="text-zinc-500">Terukur Consultant</span>
+            </div>
+
+            <div class="media-frame aspect-video w-full relative">
+              <video id="surveyVideoPlayer" autoplay muted loop playsinline controls preload="auto" class="w-full h-full object-contain"
+                     onerror="handleSurveyVideoError()" onloadeddata="handleSurveyVideoLoaded()" oncanplay="handleSurveyVideoLoaded()" onplaying="handleSurveyVideoLoaded()">
+                <source src="demo-survey-opini.mp4" type="video/mp4">
+              </video>
+
+              <button id="surveySoundBtn" onclick="toggleSurveyVideoSound()"
+                      class="absolute bottom-3 right-3 px-3 py-1.5 rounded-full bg-zinc-900/85 hover:bg-zinc-900 text-white text-xs font-medium backdrop-blur-md border border-zinc-700 flex items-center gap-1.5 transition-all shadow-md z-10"
+                      title="Klik untuk menyalakan/mematikan suara video">
+                <i id="surveySoundIcon" class="fa-solid fa-volume-xmark text-amber-400"></i>
+                <span id="surveySoundText">Bisu (Klik Suara)</span>
+              </button>
+
+              <div id="surveyVideoFallbackNotice" class="hidden absolute inset-0 bg-zinc-900/95 flex flex-col items-center justify-center p-5 text-center text-white space-y-2 z-20">
+                <i class="fa-solid fa-file-video text-2xl text-blue-400"></i>
+                <div class="text-xs font-semibold">Demo Project : Survei Opini Publik</div>
+                <div class="text-xs text-zinc-300">Dokumentasi pelaksanaan riset kuantitatif 120 responden</div>
+              </div>
+            </div>
+
+            <div class="space-y-2">
+              <h3 class="font-serif text-xl sm:text-2xl font-medium text-zinc-900 leading-snug">
+                Project : Survei Opini Publik
+              </h3>
+              <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+                Survei 120 responden tatap muka dengan kuota gender 50:50, template Google Forms berbasis variabel SPSS yang menghemat 45% waktu tim, serta proyeksi partisipasi 79,2% akurat.
+              </p>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-stone-200/80 flex items-center justify-between text-xs">
+            <span class="text-zinc-500">120 Responden &bull; Multistage Sampling</span>
+            <button onclick="openProjectModal('proj-terukur')" class="font-semibold text-blue-700 hover:text-blue-800 inline-flex items-center gap-1">
+              <span>Detail Kasus</span>
+              <i class="fa-solid fa-arrow-right text-[11px]"></i>
+            </button>
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- SECTION 3: PENGALAMAN & REKAM JEJAK (SPLIT TINTED PANEL + TIMELINE)     -->
+    <!-- ======================================================================= -->
+    <section id="experience" class="scroll-mt-24 space-y-8">
+
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+        <div>
+          <p class="text-xs font-semibold text-blue-700 mb-1">Perjalanan Karir</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-zinc-900 tracking-tight">
+            Pengalaman &amp; Kontribusi Kerja
+          </h2>
+        </div>
+        <p class="text-xs sm:text-sm text-zinc-600">
+          Rekam jejak pengelolaan data, riset lapangan, dan pembangunan sistem (2024 – Sekarang).
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+
+        <!-- Left (4 Columns): Interactive Contribution Switcher on Warm Tinted Paper -->
+        <div id="mini-dashboard" class="lg:col-span-4 bg-[#EFECE6] border border-stone-300/80 rounded-3xl p-5 sm:p-6 space-y-5 lg:sticky lg:top-24">
+          <div class="space-y-3">
+            <div class="text-xs font-semibold text-zinc-700">Pilih Instansi untuk Ringkasan Cepat</div>
+            <div class="grid grid-cols-3 gap-1.5 p-1 rounded-2xl bg-stone-200/75 text-xs font-medium">
+              <button id="tabBktBtn" onclick="switchDashboardTab('bkt')"
+                      class="dash-tab py-2 px-2 rounded-xl bg-white text-zinc-900 font-semibold shadow-sm transition-all text-center">
+                BKT Kemenhub
+              </button>
+              <button id="tabTerukurBtn" onclick="switchDashboardTab('terukur')"
+                      class="dash-tab py-2 px-2 rounded-xl text-zinc-600 hover:text-zinc-900 transition-all text-center">
+                TerUkur
+              </button>
+              <button id="tabTimesBtn" onclick="switchDashboardTab('times')"
+                      class="dash-tab py-2 px-2 rounded-xl text-zinc-600 hover:text-zinc-900 transition-all text-center">
+                Litbang Times
+              </button>
+            </div>
+          </div>
+
+          <div id="dashboardContentBox">
+            <!-- Rendered via JS -->
+          </div>
+        </div>
+
+        <!-- Right (8 Columns): High-Contrast Highlighted Career Cards -->
+        <div class="lg:col-span-8 space-y-5">
+
+          <!-- Role 1 (Current / Highlighted) -->
+          <div class="editorial-card border-l-4 border-l-blue-700 p-5 sm:p-7 space-y-4">
+            <div class="flex flex-wrap items-start justify-between gap-4">
+              <div class="flex items-start gap-3.5">
+                <div class="w-11 h-11 rounded-xl bg-[#FAF9F6] border border-stone-200 p-1.5 flex items-center justify-center shrink-0">
+                  <img src="assets/logo-bkt.png" alt="BKT" class="max-h-full max-w-full object-contain" onerror="this.style.display='none'" />
+                </div>
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="text-xs font-semibold text-blue-800 bg-blue-50 px-2.5 py-0.5 rounded-full border border-blue-200">
+                      Posisi Saat Ini &bull; Agu 2026 – Sekarang
+                    </span>
+                  </div>
+                  <h3 class="text-lg sm:text-xl font-bold text-zinc-900 mt-1.5">HR Data Analyst (Intern)</h3>
+                  <p class="text-xs sm:text-sm text-zinc-600 font-medium">Badan Kebijakan Transportasi — Kemenhub RI, Jakarta Pusat</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Key Impact Highlights -->
+            <div class="flex flex-wrap gap-2 text-xs">
+              <span class="px-3 py-1 rounded-full bg-blue-50 text-blue-800 font-semibold border border-blue-200/80">500+ Pegawai Terotomasi</span>
+              <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 font-semibold border border-emerald-200/80">95% Pencarian Lebih Cepat</span>
+              <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 font-semibold border border-emerald-200/80">90% Reduksi Error</span>
+              <span class="px-3 py-1 rounded-full bg-stone-100 text-zinc-800 font-medium border border-stone-200">Dashboard Excel 3 Lapis</span>
+            </div>
+
+            <ul class="text-xs sm:text-sm text-zinc-700 leading-relaxed space-y-2 list-disc list-outside ml-4 max-w-[75ch]">
+              <li>Mengotomasi pengelolaan <strong class="text-zinc-900 font-semibold">500+ data pegawai JF</strong> dan memangkas waktu pencarian hingga <strong class="text-zinc-900 font-semibold">95%</strong> lewat pembangunan Web SIJF dari nol (HTML, CSS, JS, Apps Script, Google Sheets).</li>
+              <li>Menurunkan risiko kesalahan input hingga <strong class="text-zinc-900 font-semibold">90%</strong> melalui logika CRUD, trigger otomatis, dan pemetaan NIP master.</li>
+              <li>Merancang Dashboard Excel 3 lapis (Raw Data, Pivot Engine, Dashboard) untuk memantau kesenjangan formasi SDM secara langsung.</li>
+            </ul>
+          </div>
+
+          <!-- Role 2 -->
+          <div class="editorial-card border-l-4 border-l-stone-400 p-5 sm:p-7 space-y-4">
+            <div class="flex flex-wrap items-start justify-between gap-4">
+              <div class="flex items-start gap-3.5">
+                <div class="w-11 h-11 rounded-xl bg-[#FAF9F6] border border-stone-200 p-1.5 flex items-center justify-center shrink-0">
+                  <img src="assets/logo-terukur.png" alt="Terukur" class="max-h-full max-w-full object-contain" onerror="this.style.display='none'" />
+                </div>
+                <div>
+                  <span class="text-xs font-semibold text-zinc-600 bg-stone-100 px-2.5 py-0.5 rounded-full border border-stone-200">
+                    Jan 2025 – Jun 2025
+                  </span>
+                  <h3 class="text-lg sm:text-xl font-bold text-zinc-900 mt-1.5">Asisten Peneliti Magang</h3>
+                  <p class="text-xs sm:text-sm text-zinc-600 font-medium">Terukur Research Consultant, Malang</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Key Impact Highlights -->
+            <div class="flex flex-wrap gap-2 text-xs">
+              <span class="px-3 py-1 rounded-full bg-blue-50 text-blue-800 font-semibold border border-blue-200/80">120 Responden (50:50)</span>
+              <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 font-semibold border border-emerald-200/80">45% Olah Data Lebih Cepat</span>
+              <span class="px-3 py-1 rounded-full bg-stone-100 text-zinc-800 font-semibold border border-stone-200">79,2% Proyeksi Akurat</span>
+            </div>
+
+            <ul class="text-xs sm:text-sm text-zinc-700 leading-relaxed space-y-2 list-disc list-outside ml-4 max-w-[75ch]">
+              <li>Menjalankan riset kuantitatif 120 responden dengan kuota gender 50:50 menggunakan Multistage Random Sampling tatap muka.</li>
+              <li>Mempercepat pengolahan data tim sebesar <strong class="text-zinc-900 font-semibold">45%</strong> lewat template Google Forms adaptif yang selaras dengan variabel SPSS.</li>
+              <li>Menghasilkan proyeksi tingkat partisipasi <strong class="text-zinc-900 font-semibold">79,2% yang terbukti akurat</strong> dan memaparkan temuan isu lewat presentasi eksekutif.</li>
+            </ul>
+          </div>
+
+          <!-- Role 3 -->
+          <div class="editorial-card border-l-4 border-l-emerald-700 p-5 sm:p-7 space-y-4">
+            <div class="flex flex-wrap items-start justify-between gap-4">
+              <div class="flex items-start gap-3.5">
+                <div class="w-11 h-11 rounded-xl bg-[#FAF9F6] border border-stone-200 p-1.5 flex items-center justify-center shrink-0">
+                  <img src="assets/logo-litbang-times.png" alt="Litbang Times" class="max-h-full max-w-full object-contain" onerror="this.style.display='none'" />
+                </div>
+                <div>
+                  <span class="text-xs font-semibold text-emerald-800 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200">
+                    Mar 2024 – Jun 2024
+                  </span>
+                  <h3 class="text-lg sm:text-xl font-bold text-zinc-900 mt-1.5">Enumerator Lapangan</h3>
+                  <p class="text-xs sm:text-sm text-zinc-600 font-medium">Litbang Times Indonesia, Malang</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Key Impact Highlights -->
+            <div class="flex flex-wrap gap-2 text-xs">
+              <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 font-semibold border border-emerald-200/80">100% Validitas Data</span>
+              <span class="px-3 py-1 rounded-full bg-stone-100 text-zinc-800 font-semibold border border-stone-200">30 Kepala Keluarga (RT/KK)</span>
+              <span class="px-3 py-1 rounded-full bg-stone-100 text-zinc-800 font-medium border border-stone-200">Prosedur Kish Grid</span>
+            </div>
+
+            <ul class="text-xs sm:text-sm text-zinc-700 leading-relaxed space-y-2 list-disc list-outside ml-4 max-w-[75ch]">
+              <li>Mengumpulkan data primer 30 responden tingkat kota dengan <strong class="text-zinc-900 font-semibold">validitas 100%</strong> melalui penarikan sampel acak berjenjang hingga tingkat RT/KK.</li>
+              <li>Menjaga objektivitas pemilihan responden melalui prosedur tabel <strong class="text-zinc-900 font-semibold">Kish Grid</strong> dan kelengkapan berita acara lapangan.</li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- SECTION 4: KEAHLIAN & ALAT KERJA (OPEN EDITORIAL 3-COLUMN INDEX)        -->
+    <!-- ======================================================================= -->
+    <section id="skills" class="scroll-mt-24 space-y-6">
+
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+        <div>
+          <p class="text-xs font-semibold text-blue-700 mb-1">Kompetensi Utama</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-zinc-900 tracking-tight">
+            Keahlian &amp; Alat Kerja
+          </h2>
+        </div>
+        <p class="text-xs sm:text-sm text-zinc-600">Siap diterapkan langsung dalam pekerjaan sehari-hari.</p>
+      </div>
+
+      <div class="border-y border-stone-300/80 py-8 grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-0 md:divide-x divide-stone-300/70">
+
+        <!-- Pillar 1 -->
+        <div class="md:pr-8 space-y-4">
+          <div class="flex items-center gap-3">
+            <span class="w-9 h-9 rounded-full bg-blue-50 text-blue-700 border border-blue-200/80 flex items-center justify-center text-sm shrink-0">
+              <i class="fa-solid fa-chart-line"></i>
+            </span>
+            <div>
+              <h3 class="text-base font-bold text-zinc-900">Analisis Data &amp; Visualisasi</h3>
+              <p class="text-xs text-zinc-500">Spreadsheet &amp; Statistik Inferensial</p>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+            Pengolahan data tabular tingkat lanjut, uji asumsi klasik &amp; regresi linear OLS, serta perancangan dashboard analitik satu layar yang mudah dibaca pimpinan.
+          </p>
+          <div class="flex flex-wrap gap-1.5 text-xs pt-1">
+            <span class="px-2.5 py-1 rounded-full bg-white border border-stone-300/80 text-zinc-700 font-medium">Excel (Pivot &amp; Slicer)</span>
+            <span class="px-2.5 py-1 rounded-full bg-white border border-stone-300/80 text-zinc-700 font-medium">IBM SPSS v27</span>
+            <span class="px-2.5 py-1 rounded-full bg-white border border-stone-300/80 text-zinc-700 font-medium">SQL Relasional</span>
+            <span class="px-2.5 py-1 rounded-full bg-white border border-stone-300/80 text-zinc-700 font-medium">Google Sheets</span>
+            <span class="px-2.5 py-1 rounded-full bg-white border border-stone-300/80 text-zinc-700 font-medium">Canva Infografis</span>
+          </div>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="md:px-8 space-y-4">
+          <div class="flex items-center gap-3">
+            <span class="w-9 h-9 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200/80 flex items-center justify-center text-sm shrink-0">
+              <i class="fa-solid fa-code"></i>
+            </span>
+            <div>
+              <h3 class="text-base font-bold text-zinc-900">Rekayasa Sistem &amp; Otomasi</h3>
+              <p class="text-xs text-zinc-500">Aplikasi Web &amp; Alur Kerja Otomatis</p>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+            Membangun sistem informasi web mandiri dari nol, menghubungkan form input ke database cloud tanpa server, serta otomasi laporan PDF sekali klik.
+          </p>
+          <div class="flex flex-wrap gap-1.5 text-xs pt-1">
+            <span class="px-2.5 py-1 rounded-full bg-white border border-stone-300/80 text-zinc-700 font-medium">Google Apps Script</span>
+            <span class="px-2.5 py-1 rounded-full bg-white border border-stone-300/80 text-zinc-700 font-medium">Operasi CRUD</span>
+            <span class="px-2.5 py-1 rounded-full bg-white border border-stone-300/80 text-zinc-700 font-medium">Database Mapping</span>
+            <span class="px-2.5 py-1 rounded-full bg-white border border-stone-300/80 text-zinc-700 font-medium">Otomasi PDF</span>
+            <span class="px-2.5 py-1 rounded-full bg-white border border-stone-300/80 text-zinc-700 font-medium">HTML / CSS / JS</span>
+            <span class="px-2.5 py-1 rounded-full bg-white border border-stone-300/80 text-zinc-700 font-medium">Google Forms Adaptif</span>
+          </div>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="md:pl-8 space-y-4">
+          <div class="flex items-center gap-3">
+            <span class="w-9 h-9 rounded-full bg-stone-200/80 text-zinc-800 border border-stone-300 flex items-center justify-center text-sm shrink-0">
+              <i class="fa-solid fa-clipboard-list"></i>
+            </span>
+            <div>
+              <h3 class="text-base font-bold text-zinc-900">Metodologi Riset &amp; Kebijakan</h3>
+              <p class="text-xs text-zinc-500">Sampling Ilmiah &amp; Administrasi</p>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+            Penarikan sampel probabilitas objektif, pengendalian validitas responden lapangan, pembersihan data primer, serta penyusunan naskah kebijakan dan SOP perkantoran.
+          </p>
+          <div class="flex flex-wrap gap-1.5 text-xs pt-1">
+            <span class="px-2.5 py-1 rounded-full bg-white border border-stone-300/80 text-zinc-700 font-medium">Skala Likert 6D</span>
+            <span class="px-2.5 py-1 rounded-full bg-white border border-stone-300/80 text-zinc-700 font-medium">Multistage Sampling</span>
+            <span class="px-2.5 py-1 rounded-full bg-white border border-stone-300/80 text-zinc-700 font-medium">Kish Grid</span>
+            <span class="px-2.5 py-1 rounded-full bg-white border border-stone-300/80 text-zinc-700 font-medium">Data Cleaning</span>
+            <span class="px-2.5 py-1 rounded-full bg-white border border-stone-300/80 text-zinc-700 font-medium">Kebijakan Publik</span>
+            <span class="px-2.5 py-1 rounded-full bg-white border border-stone-300/80 text-zinc-700 font-medium">Administrasi SOP</span>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- SECTION 5: PENDIDIKAN & 4 SERTIFIKAT RESMI (FULL WIDTH)                 -->
+    <!-- ======================================================================= -->
+    <section id="education" class="scroll-mt-24 space-y-7">
+
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+        <div>
+          <p class="text-xs font-semibold text-emerald-700 mb-1">Kualifikasi Akademik</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-zinc-900 tracking-tight">
+            Pendidikan &amp; Sertifikat Pelatihan
+          </h2>
+        </div>
+        <span class="text-xs sm:text-sm text-zinc-500">Klik kartu sertifikat untuk memperbesar</span>
+      </div>
+
+      <!-- Education Full-Width Banner -->
+      <div class="editorial-card p-5 sm:p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="flex items-start sm:items-center gap-4">
+          <img src="assets/logo-ub.png" alt="UB" class="h-10 w-auto object-contain shrink-0" onerror="this.style.display='none'" />
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h3 class="text-base sm:text-lg font-bold text-zinc-900">Universitas Brawijaya</h3>
+              <span class="text-xs text-zinc-400 hidden sm:inline">&bull;</span>
+              <span class="text-xs sm:text-sm text-zinc-600 font-medium">Sarjana Ilmu Politik (S.IP.) &bull; Agu 2022 – Jun 2026</span>
+            </div>
+            <p class="text-xs sm:text-sm text-zinc-600 mt-1">
+              Fokus Studi: Metodologi Riset Kuantitatif, Analisis Perilaku Pemilih, Kebijakan Publik, dan Pengolahan Data Sosial-Politik.
+            </p>
+          </div>
+        </div>
+        <span class="text-xs sm:text-sm font-semibold text-blue-800 bg-blue-50 px-4 py-1.5 rounded-full border border-blue-200 shrink-0 self-start md:self-center">
+          IPK 3.60 / 4.00
+        </span>
+      </div>
+
+      <!-- 4 Official Certificates (4-Column Full-Screen Grid) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+        <!-- Cert 1: MySkill SQL -->
+        <div class="editorial-card p-3 space-y-2.5 cursor-pointer group"
+             onclick="openCertificateModal('sertifikat-sql.jpg', 'SQL Introduction for Data Analysis', 'MySkill Short Class — 13 Jul 2026 (No. 330779/DTA/LM/07/2026)')">
+          <div class="relative aspect-[4/3] w-full rounded-xl overflow-hidden bg-white border border-stone-200">
+            <img src="sertifikat-sql.jpg" alt="Sertifikat SQL MySkill" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="renderDummyMedia(this, 'cert-sql')" />
+            <div class="absolute inset-0 bg-zinc-900/35 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white text-xs font-medium gap-1.5">
+              <i class="fa-solid fa-expand"></i> Perbesar
+            </div>
+          </div>
+          <div class="px-1">
+            <span class="text-xs font-semibold text-blue-700 block">MySkill &bull; Jul 2026</span>
+            <div class="text-sm font-bold text-zinc-900 line-clamp-1 mt-0.5">SQL Introduction for Data Analysis</div>
+          </div>
+        </div>
+
+        <!-- Cert 2: IBM SkillsBuild -->
+        <div class="editorial-card p-3 space-y-2.5 cursor-pointer group"
+             onclick="openCertificateModal('sertifikat-ibm.jpg', 'Getting Started with Data', 'IBM SkillsBuild — 11 Jul 2026 (Credly Verified)')">
+          <div class="relative aspect-[4/3] w-full rounded-xl overflow-hidden bg-white border border-stone-200">
+            <img src="sertifikat-ibm.jpg" alt="Sertifikat IBM SkillsBuild" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="renderDummyMedia(this, 'cert-ibm')" />
+            <div class="absolute inset-0 bg-zinc-900/35 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white text-xs font-medium gap-1.5">
+              <i class="fa-solid fa-expand"></i> Perbesar
+            </div>
+          </div>
+          <div class="px-1">
+            <span class="text-xs font-semibold text-zinc-600 block">IBM SkillsBuild &bull; Jul 2026</span>
+            <div class="text-sm font-bold text-zinc-900 line-clamp-1 mt-0.5">Getting Started with Data</div>
+          </div>
+        </div>
+
+        <!-- Cert 3: Kursus Digital Microsoft Office -->
+        <div class="editorial-card p-3 space-y-2.5 cursor-pointer group"
+             onclick="openCertificateModal('sertifikat-office.jpg', 'Sertifikasi Microsoft Office (Nilai Rata-rata: 100)', 'Kursus Digital & LKP Borju Komputer — 17 Jul 2026 (No. 22382.28.49651)')">
+          <div class="relative aspect-[4/3] w-full rounded-xl overflow-hidden bg-white border border-stone-200">
+            <img src="sertifikat-office.jpg" alt="Sertifikat Microsoft Office" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="renderDummyMedia(this, 'cert-office')" />
+            <div class="absolute inset-0 bg-zinc-900/35 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white text-xs font-medium gap-1.5">
+              <i class="fa-solid fa-expand"></i> Perbesar
+            </div>
+          </div>
+          <div class="px-1">
+            <span class="text-xs font-semibold text-blue-700 block">Kursus Digital &bull; Jul 2026</span>
+            <div class="text-sm font-bold text-zinc-900 line-clamp-1 mt-0.5">Microsoft Office (Nilai 100)</div>
+          </div>
+        </div>
+
+        <!-- Cert 4: YEC BNSP -->
+        <div class="editorial-card p-3 space-y-2.5 cursor-pointer group"
+             onclick="openCertificateModal('sertifikat-bnsp.jpg', 'Administrasi Perkantoran (Persiapan BNSP)', 'YEC / Yureka Edukasi Cipta — 23 Jul 2026 (No. 00173496)')">
+          <div class="relative aspect-[4/3] w-full rounded-xl overflow-hidden bg-white border border-stone-200">
+            <img src="sertifikat-bnsp.jpg" alt="Sertifikat YEC BNSP" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="renderDummyMedia(this, 'cert-bnsp')" />
+            <div class="absolute inset-0 bg-zinc-900/35 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white text-xs font-medium gap-1.5">
+              <i class="fa-solid fa-expand"></i> Perbesar
+            </div>
+          </div>
+          <div class="px-1">
+            <span class="text-xs font-semibold text-emerald-700 block">YEC / BNSP &bull; Jul 2026</span>
+            <div class="text-sm font-bold text-zinc-900 line-clamp-1 mt-0.5">Administrasi Perkantoran</div>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- SECTION 6: DOKUMENTASI AKTIVITAS KERJA (FULL-WIDTH WIDE PANORAMA)       -->
+    <!-- ======================================================================= -->
+    <section id="behind-the-scenes" class="scroll-mt-24 space-y-5">
+
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+        <div>
+          <p class="text-xs font-semibold text-blue-700 mb-1">Dokumentasi Kegiatan</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-zinc-900 tracking-tight">
+            Aktivitas Kerja &amp; Kolaborasi Tim
+          </h2>
+        </div>
+        <button onclick="openCurrentSlideLightbox()" class="self-start sm:self-auto text-xs font-semibold text-zinc-700 hover:text-blue-700 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white border border-stone-300/80 transition-colors">
+          <i class="fa-solid fa-expand text-[11px]"></i>
+          <span>Lihat Foto Penuh</span>
+        </button>
+      </div>
+
+      <div class="relative overflow-hidden rounded-3xl w-full aspect-[16/10] sm:aspect-[2/1] lg:aspect-[12/5] max-h-[75vh] bg-zinc-900 border border-stone-300/80 shadow-sm group cursor-pointer"
+           onclick="openCurrentSlideLightbox()">
+
+        <!-- 3 Real Wide Activity Photos (Framed Wide & Face-Safe) -->
+        <img id="slideImg0" src="foto-kerja-1.jpg" alt="Dokumentasi Kegiatan 1"
+             class="slide-image object-cover object-center w-full h-full absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-100"
+             onerror="handleSlideError(this, 0)" />
+
+        <img id="slideImg1" src="foto-kerja-2.jpg" alt="Dokumentasi Kegiatan 2"
+             class="slide-image object-cover object-[center_28%] w-full h-full absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0"
+             onerror="handleSlideError(this, 1)" />
+
+        <img id="slideImg2" src="foto-kerja-3.jpg" alt="Dokumentasi Kegiatan 3"
+             class="slide-image object-cover object-[center_28%] w-full h-full absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0"
+             onerror="handleSlideError(this, 2)" />
+
+        <!-- Editorial Vignette -->
+        <div class="absolute inset-0 bg-gradient-to-t from-zinc-950/85 via-transparent to-zinc-950/35 pointer-events-none z-10"></div>
+
+        <!-- Subtle Editorial Top Bar -->
+        <div class="absolute top-4 left-4 right-4 z-20 flex items-center justify-between gap-2">
+          <div class="px-3.5 py-1.5 rounded-full bg-zinc-900/65 backdrop-blur-md border border-white/15 text-white text-xs font-medium flex items-center gap-2 pointer-events-none">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+            <span>Dokumentasi Aktivitas Kerja</span>
+          </div>
+
+          <div class="flex items-center gap-1.5" onclick="event.stopPropagation()">
+            <button onclick="prevSlide()" class="w-9 h-9 rounded-full bg-zinc-900/65 hover:bg-zinc-900 backdrop-blur-md border border-white/15 text-white text-xs flex items-center justify-center transition-colors" title="Foto sebelumnya">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button onclick="nextSlide(); resetSlideTimer();" class="w-9 h-9 rounded-full bg-zinc-900/65 hover:bg-zinc-900 backdrop-blur-md border border-white/15 text-white text-xs flex items-center justify-center transition-colors" title="Foto berikutnya">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Bottom Caption & Dots -->
+        <div class="absolute bottom-5 left-5 right-5 z-20 flex items-end justify-between gap-4">
+          <div class="text-white space-y-1 max-w-2xl pointer-events-none">
+            <div id="slideCaptionTitle" class="font-serif text-lg sm:text-2xl font-medium leading-snug drop-shadow">
+              BKT Kemenhub RI — Penguatan Analis Kebijakan
+            </div>
+            <p id="slideCaptionDesc" class="text-xs sm:text-sm text-zinc-200 leading-relaxed drop-shadow line-clamp-2">
+              Sinergi tim &amp; koordinasi teknis pengelolaan data SDM Jabatan Fungsional.
+            </p>
+          </div>
+
+          <div id="slideDotsContainer" onclick="event.stopPropagation()" class="px-3 py-1.5 rounded-full bg-zinc-900/65 backdrop-blur-md border border-white/15 flex items-center gap-1.5 shrink-0">
+            <!-- Rendered dynamically via JS -->
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ========================================================================= -->
+  <!-- FOOTER                                                                    -->
+  <!-- ========================================================================= -->
+  <footer class="w-full max-w-[1600px] mx-auto px-5 sm:px-8 lg:px-12 xl:px-16 py-8 border-t border-stone-300/80 flex flex-wrap items-center justify-between gap-4 text-xs text-zinc-600">
+    <div class="flex items-center gap-2.5">
+      <span class="font-serif italic text-base text-zinc-900 font-medium">Harim Apriana, S.IP.</span>
+      <span class="text-stone-400">&bull;</span>
+      <span>&copy; 2026</span>
+    </div>
+    <div class="flex flex-wrap items-center gap-4">
+      <span>Malang / Jakarta</span>
+      <span class="text-stone-400">&bull;</span>
+      <a href="mailto:harimapriana15@gmail.com" class="hover:text-blue-700 transition-colors">harimapriana15@gmail.com</a>
+      <span class="text-stone-400">&bull;</span>
+      <a href="#hero" class="hover:text-zinc-900 font-semibold transition-colors">Kembali ke Atas &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- ========================================================================= -->
+  <!-- PROJECT DETAIL MODAL                                                      -->
+  <!-- ========================================================================= -->
+  <div id="projectModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-3 sm:p-6 overflow-hidden">
+    <div id="modalBackdrop" onclick="closeProjectModal()" class="absolute inset-0 bg-zinc-950/60 backdrop-blur-sm transition-opacity duration-300 opacity-0"></div>
+
+    <div id="modalContainer" class="relative w-full max-w-3xl bg-white border border-stone-200 rounded-3xl shadow-2xl flex flex-col max-h-[90vh] overflow-hidden transform transition-all duration-300 scale-95 opacity-0 z-10">
+      <div class="p-5 sm:p-6 border-b border-stone-200/80 flex items-start justify-between gap-4 bg-[#FAF9F6]">
+        <div class="flex items-start gap-3.5">
+          <div class="w-12 h-12 rounded-2xl bg-white border border-stone-200 p-1.5 flex items-center justify-center shrink-0">
+            <img id="modalLogo" src="" alt="Instansi" class="max-h-full max-w-full object-contain" />
+          </div>
+          <div>
+            <span id="modalCategory" class="text-xs font-semibold text-blue-700">Kategori</span>
+            <h3 id="modalTitle" class="font-serif text-xl sm:text-2xl font-medium text-zinc-900 leading-snug mt-0.5">
+              Judul Proyek
+            </h3>
+            <p id="modalSubtitle" class="text-xs text-zinc-500 mt-0.5">Subjudul Instansi</p>
+          </div>
+        </div>
+
+        <button onclick="closeProjectModal()" class="p-2 rounded-full text-zinc-400 hover:text-zinc-800 hover:bg-stone-200/60 transition-colors" title="Tutup (Esc)">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+
+      <div class="p-6 sm:p-8 overflow-y-auto space-y-5 flex-1 text-zinc-700 text-sm">
+        <div id="modalContentText" class="space-y-4"></div>
+      </div>
+
+      <div class="p-4 border-t border-stone-200/80 bg-[#FAF9F6] flex items-center justify-between text-xs text-zinc-500">
+        <span>Dokumentasi Terverifikasi</span>
+        <button onclick="closeProjectModal()" class="px-5 py-1.5 rounded-full bg-zinc-900 hover:bg-blue-700 text-white font-semibold transition-colors">
+          Tutup
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================= -->
+  <!-- LIGHTBOX MODAL (UNTUK MEMPERBESAR SERTIFIKAT & DOKUMEN)                   -->
+  <!-- ========================================================================= -->
+  <div id="lightboxModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+    <div id="lightboxBackdrop" onclick="closeLightbox()" class="absolute inset-0 bg-zinc-950/80 backdrop-blur-sm transition-opacity duration-300 opacity-0"></div>
+
+    <div id="lightboxContainer" class="relative max-w-4xl max-h-[90vh] bg-white border border-stone-200 rounded-3xl overflow-hidden shadow-2xl z-10 flex flex-col transform transition-all duration-300 scale-95 opacity-0">
+      <div class="p-4 sm:px-6 border-b border-stone-200 flex items-center justify-between bg-[#FAF9F6]">
+        <div>
+          <h4 id="lightboxTitle" class="text-sm font-bold text-zinc-900">Pratinjau Dokumen</h4>
+          <p id="lightboxSubtitle" class="text-xs text-zinc-500 mt-0.5"></p>
+        </div>
+        <button onclick="closeLightbox()" class="p-2 rounded-full text-zinc-400 hover:text-zinc-800 hover:bg-stone-200/60" title="Tutup (Esc)">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+
+      <div class="p-4 flex items-center justify-center overflow-auto max-h-[78vh] bg-zinc-950">
+        <img id="lightboxImage" src="" alt="Preview" class="max-w-full max-h-[72vh] object-contain rounded-xl shadow-sm" onerror="handleLightboxFallback(this)" />
+
+        <div id="lightboxFallbackBox" class="hidden p-8 text-center space-y-3 bg-zinc-900 rounded-2xl text-white max-w-md">
+          <div class="w-14 h-14 rounded-2xl bg-zinc-800 border border-zinc-700 flex items-center justify-center mx-auto text-blue-400 text-xl">
+            <i class="fa-solid fa-file-shield"></i>
+          </div>
+          <div class="text-sm font-bold">Dokumentasi Visual Resmi</div>
+          <p id="lightboxFallbackHint" class="text-xs text-zinc-300 leading-relaxed max-w-md mx-auto"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================= -->
+  <!-- JAVASCRIPT LOGIC                                                          -->
+  <!-- ========================================================================= -->
+  <script>
+    // 1. Live WIB Clock
+    function updateWIBClock() {
+      const now = new Date();
+      const optionsTime = { timeZone: 'Asia/Jakarta', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false };
+      const timeStr = new Intl.DateTimeFormat('id-ID', optionsTime).format(now);
+      const clockEl = document.getElementById('liveClockWIB');
+      if (clockEl) clockEl.innerText = `${timeStr} WIB`;
+    }
+    setInterval(updateWIBClock, 1000);
+    updateWIBClock();
+
+    // 2. Copy Email & Toast Notification
+    function copyEmailToClipboard() {
+      const email = 'harimapriana15@gmail.com';
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(email).then(() => showToast('Email berhasil disalin', email)).catch(() => fallbackCopyText(email));
+      } else {
+        fallbackCopyText(email);
+      }
+    }
+
+    function fallbackCopyText(text) {
+      const textArea = document.createElement('textarea');
+      textArea.value = text;
+      textArea.style.position = 'fixed';
+      textArea.style.opacity = '0';
+      document.body.appendChild(textArea);
+      textArea.select();
+      try {
+        document.execCommand('copy');
+        showToast('Email berhasil disalin', text);
+      } catch (err) {
+        alert('Email: ' + text);
+      }
+      document.body.removeChild(textArea);
+    }
+
+    function showToast(title, desc) {
+      const container = document.getElementById('toastContainer');
+      const toast = document.createElement('div');
+      toast.className = 'toast-animate px-4 py-3 rounded-2xl bg-zinc-900 text-white shadow-2xl border border-zinc-800 flex items-center gap-3 pointer-events-auto';
+      toast.innerHTML = `
+        <div class="w-7 h-7 rounded-full bg-emerald-500 text-zinc-950 flex items-center justify-center text-xs font-bold shrink-0">
+          <i class="fa-solid fa-check"></i>
+        </div>
+        <div>
+          <div class="text-xs font-bold leading-tight">${title}</div>
+          <div class="text-xs text-zinc-400">${desc}</div>
+        </div>
+      `;
+      container.appendChild(toast);
+      setTimeout(() => {
+        toast.style.transition = 'all 0.4s ease';
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(-10px)';
+        setTimeout(() => toast.remove(), 400);
+      }, 3200);
+    }
+
+    // 3. Interactive Contribution Switcher
+    const dashboardData = {
+      bkt: {
+        title: 'Badan Kebijakan Transportasi — Kemenhub RI',
+        badge: 'Sistem Informasi & Analisis SDM',
+        period: 'Agu 2026 – Sekarang',
+        summary: 'Membangun sistem web CRUD dan dashboard analisis SDM untuk 500+ pegawai.',
+        stats: [
+          { label: 'Data Dikelola', val: '500+ Pegawai', color: 'text-blue-700' },
+          { label: 'Efisiensi Cari', val: 'Pangkas 95%', color: 'text-emerald-700' },
+          { label: 'Human Error', val: 'Turun 90%', color: 'text-emerald-700' },
+          { label: 'Output Laporan', val: 'PDF Otomatis', color: 'text-zinc-900' }
+        ],
+        desc: 'Merancang aplikasi Web SIJF dari nol (HTML, CSS, JS, Google Apps Script, Google Sheets) serta Dashboard Excel 3 lapis untuk memetakan kesenjangan formasi secara real-time.'
+      },
+      terukur: {
+        title: 'Terukur Research Consultant',
+        badge: 'Riset Kuantitatif & Opini Publik',
+        period: 'Jan 2025 – Jun 2025',
+        summary: 'Survei elektoral 120 responden tatap muka dengan proyeksi partisipasi 79,2% akurat.',
+        stats: [
+          { label: 'Total Responden', val: '120 Mahasiswa', color: 'text-blue-700' },
+          { label: 'Kuota Gender', val: '50:50 Presisi', color: 'text-zinc-900' },
+          { label: 'Efisiensi Forms', val: '+45% Cepat', color: 'text-emerald-700' },
+          { label: 'Akurasi Proyeksi', val: '79,2% Tepat', color: 'text-blue-700' }
+        ],
+        desc: 'Menjalankan siklus riset menyeluruh dari perancangan kuesioner 6 dimensi, uji lapangan, sampling frame Excel, hingga template Google Forms adaptif berbasis variabel SPSS.'
+      },
+      times: {
+        title: 'Litbang Times Indonesia',
+        badge: 'Survei Lapangan Probabilitas',
+        period: 'Mar 2024 – Jun 2024',
+        summary: 'Pengumpulan data primer 30 kepala keluarga dengan validitas 100% terverifikasi.',
+        stats: [
+          { label: 'Responden RT/KK', val: '30 KK', color: 'text-emerald-700' },
+          { label: 'Validitas Data', val: '100% Valid', color: 'text-blue-700' },
+          { label: 'Seleksi Responden', val: 'Kish Grid', color: 'text-zinc-900' },
+          { label: 'Kepatuhan Riset', val: 'Berita Acara', color: 'text-zinc-900' }
+        ],
+        desc: 'Menerapkan penarikan sampel acak berjenjang hingga tingkat RT/KK memakai lembar angka acak dan tabel Kish Grid untuk menjaga objektivitas responden di lapangan.'
+      }
+    };
+
+    function renderDashboardContent(key) {
+      const data = dashboardData[key];
+      const box = document.getElementById('dashboardContentBox');
+      if (!box || !data) return;
+
+      box.innerHTML = `
+        <div class="space-y-4">
+          <div>
+            <div class="text-xs font-medium text-blue-700">${data.badge} &bull; ${data.period}</div>
+            <h3 class="font-serif text-xl sm:text-2xl font-medium text-zinc-900 mt-1">${data.title}</h3>
+            <p class="text-xs sm:text-sm text-zinc-700 font-medium mt-1.5">${data.summary}</p>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2.5">
+            ${data.stats.map(s => `
+              <div class="p-3.5 rounded-2xl bg-white border border-stone-200/90">
+                <span class="text-[11px] text-zinc-500 block">${s.label}</span>
+                <div class="font-serif text-lg sm:text-xl font-medium ${s.color} mt-0.5">${s.val}</div>
+              </div>
+            `).join('')}
+          </div>
+
+          <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+            ${data.desc}
+          </p>
+        </div>
+      `;
+    }
+
+    function switchDashboardTab(key) {
+      const tabs = ['bkt', 'terukur', 'times'];
+      tabs.forEach(t => {
+        const btn = document.getElementById(`tab${t.charAt(0).toUpperCase() + t.slice(1)}Btn`);
+        if (btn) {
+          if (t === key) {
+            btn.className = 'dash-tab py-2 px-2 rounded-xl bg-white text-zinc-900 font-semibold shadow-sm transition-all text-center';
+          } else {
+            btn.className = 'dash-tab py-2 px-2 rounded-xl text-zinc-600 hover:text-zinc-900 transition-all text-center';
+          }
+        }
+      });
+      renderDashboardContent(key);
+    }
+    renderDashboardContent('bkt');
+
+    // 4. Certificate Fallback Visual Renderer
+    function renderDummyMedia(imgEl, type) {
+      imgEl.onerror = null;
+      let svgContent = '';
+
+      if (type.startsWith('cert')) {
+        const certNames = {
+          'cert-sql': 'MySkill SQL Data Analysis',
+          'cert-ibm': 'IBM SkillsBuild Data Analysis',
+          'cert-office': 'Microsoft Office (Nilai 100)',
+          'cert-bnsp': 'YEC Administrasi Perkantoran'
+        };
+        const certName = certNames[type] || 'Sertifikat Kompetensi';
+        svgContent = `
+          <svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" fill="#18181B">
+            <rect width="400" height="300" fill="#18181B"/>
+            <rect x="20" y="20" width="360" height="260" rx="12" fill="#27272A" stroke="#3F3F46" stroke-width="2"/>
+            <circle cx="200" cy="90" r="28" fill="#1D4ED8"/>
+            <path d="M 190 90 L 197 97 L 212 82" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <text x="200" y="150" fill="#FAFAFA" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle">SERTIFIKAT RESMI 2026</text>
+            <text x="200" y="175" fill="#93C5FD" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">${certName}</text>
+            <text x="200" y="210" fill="#A1A1AA" font-family="sans-serif" font-size="11" text-anchor="middle">Terverifikasi • Klik untuk Perbesar</text>
+          </svg>
+        `;
+      }
+
+      if (svgContent) {
+        imgEl.src = 'data:image/svg+xml;utf8,' + encodeURIComponent(svgContent);
+      }
+    }
+
+    // 5. Project Detail Modal Data
+    const projectsData = {
+      'proj-bkt-web': {
+        category: 'Otomasi Sistem Web',
+        title: 'Web Sistem Informasi Jabatan Fungsional',
+        subtitle: 'Badan Kebijakan Transportasi — Kemenhub RI (Agu 2026 – Sekarang)',
+        logoUrl: 'assets/logo-bkt.png',
+        textHtml: `
+          <div class="space-y-4">
+            <div class="p-4 rounded-2xl bg-[#FAF9F6] border border-stone-200">
+              <h5 class="text-xs font-bold text-blue-700 uppercase tracking-wide mb-1">1. Latar Belakang &amp; Permasalahan</h5>
+              <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+                Pengelolaan 500+ data pegawai Jabatan Fungsional di Badan Kebijakan Transportasi sebelumnya tersebar di berbagai spreadsheet tanpa relasi tunggal. Pencarian memakan waktu berjam-jam dan rawan kesalahan input manual pada NIP, pangkat/golongan, maupun riwayat pelantikan.
+              </p>
+            </div>
+            <div class="p-4 rounded-2xl bg-[#FAF9F6] border border-stone-200">
+              <h5 class="text-xs font-bold text-blue-700 uppercase tracking-wide mb-1">2. Peran &amp; Tanggung Jawab</h5>
+              <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+                Sebagai <strong>HR Data Analyst (Intern)</strong> yang merancang dan membangun aplikasi Web SIJF secara mandiri dari nol menggunakan HTML, CSS, JavaScript, Google Apps Script (GAS), dan Google Sheets.
+              </p>
+            </div>
+            <div class="p-4 rounded-2xl bg-[#FAF9F6] border border-stone-200">
+              <h5 class="text-xs font-bold text-blue-700 uppercase tracking-wide mb-1">3. Implementasi Teknis</h5>
+              <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+                Menerapkan operasi CRUD, trigger otomasi, pemetaan relasi NIP master, ekspor dokumen otomatis ke PDF untuk bahan paparan pimpinan, serta User Acceptance Testing (UAT) iteratif bersama pengguna internal.
+              </p>
+            </div>
+            <div class="grid grid-cols-2 gap-3 text-xs">
+              <div class="p-3.5 rounded-2xl bg-blue-50 border border-blue-200 text-blue-950">
+                <span class="block text-zinc-600">Efisiensi Pencarian Data</span>
+                <span class="font-serif text-lg font-medium">Pangkas 95% Waktu</span>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-950">
+                <span class="block text-zinc-600">Reduksi Human Error</span>
+                <span class="font-serif text-lg font-medium">Turun Hingga 90%</span>
+              </div>
+            </div>
+          </div>
+        `
+      },
+      'proj-bkt-excel': {
+        category: 'Visualisasi & Analisis Kesenjangan SDM',
+        title: 'Dashboard Excel Jabatan Fungsional Tiga Lapis',
+        subtitle: 'Badan Kebijakan Transportasi — Kemenhub RI (Agu 2026 – Sekarang)',
+        logoUrl: 'assets/logo-bkt.png',
+        textHtml: `
+          <div class="space-y-4">
+            <div class="p-4 rounded-2xl bg-[#FAF9F6] border border-stone-200">
+              <h5 class="text-xs font-bold text-blue-700 uppercase tracking-wide mb-1">1. Latar Belakang &amp; Permasalahan</h5>
+              <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+                Pimpinan BKT Kemenhub membutuhkan visibilitas cepat atas kesenjangan formasi JF dan rasio keterpenuhan SDM lintas unit kerja guna mempercepat keputusan penempatan staf.
+              </p>
+            </div>
+            <div class="p-4 rounded-2xl bg-[#FAF9F6] border border-stone-200">
+              <h5 class="text-xs font-bold text-blue-700 uppercase tracking-wide mb-1">2. Peran &amp; Tanggung Jawab</h5>
+              <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+                Merancang arsitektur spreadsheet 3 lapis: Lapis 1 (Raw Data terstandardisasi), Lapis 2 (Pivot Engine kalkulasi dinamis), dan Lapis 3 (Dashboard Visual Eksekutif).
+              </p>
+            </div>
+            <div class="p-4 rounded-2xl bg-[#FAF9F6] border border-stone-200">
+              <h5 class="text-xs font-bold text-blue-700 uppercase tracking-wide mb-1">3. Implementasi Teknis</h5>
+              <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+                Integrasi formula COUNTIFS, GETPIVOTDATA, IF/IFERROR, Slicer multi-dimensi (Unit Kerja, Golongan, Status Pelantikan), PivotChart, dan Conditional Formatting otomatis.
+              </p>
+            </div>
+            <div class="grid grid-cols-2 gap-3 text-xs">
+              <div class="p-3.5 rounded-2xl bg-blue-50 border border-blue-200 text-blue-950">
+                <span class="block text-zinc-600">Tampilan Metrik</span>
+                <span class="font-serif text-lg font-medium">Single-View Terpusat</span>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-stone-100 border border-stone-200 text-zinc-900">
+                <span class="block text-zinc-600">Kalkulasi Kesenjangan</span>
+                <span class="font-serif text-lg font-medium">Real-Time Gap Analysis</span>
+              </div>
+            </div>
+          </div>
+        `
+      },
+      'proj-terukur': {
+        category: 'Riset Kuantitatif & Opini Publik',
+        title: 'Project : Survei Opini Publik',
+        subtitle: 'Terukur Research Consultant — Pemira FISIP UB 2025',
+        logoUrl: 'assets/logo-terukur.png',
+        textHtml: `
+          <div class="space-y-4">
+            <div class="p-4 rounded-2xl bg-[#FAF9F6] border border-stone-200">
+              <h5 class="text-xs font-bold text-blue-700 uppercase tracking-wide mb-1">1. Latar Belakang &amp; Permasalahan</h5>
+              <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+                Kebutuhan proyeksi akurat atas elektabilitas kandidat Presiden BEM dan pemetaan isu kemahasiswaan kritis menjelang Pemilihan Raya Mahasiswa FISIP UB 2025.
+              </p>
+            </div>
+            <div class="p-4 rounded-2xl bg-[#FAF9F6] border border-stone-200">
+              <h5 class="text-xs font-bold text-blue-700 uppercase tracking-wide mb-1">2. Peran &amp; Tanggung Jawab</h5>
+              <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+                Sebagai <strong>Asisten Peneliti Magang</strong> yang mengeksekusi siklus riset kuantitatif dari perancangan kuesioner 6 dimensi, pilot testing, hingga sampling frame di Excel.
+              </p>
+            </div>
+            <div class="p-4 rounded-2xl bg-[#FAF9F6] border border-stone-200">
+              <h5 class="text-xs font-bold text-blue-700 uppercase tracking-wide mb-1">3. Implementasi Teknis</h5>
+              <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+                Penarikan Multistage Random Sampling pada 120 responden (kuota gender 50:50), template Google Forms adaptif berbasis variabel SPSS (hemat waktu 45%), serta pembuatan deck PPT eksekutif dan infografis Canva.
+              </p>
+            </div>
+            <div class="grid grid-cols-2 gap-3 text-xs">
+              <div class="p-3.5 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-950">
+                <span class="block text-zinc-600">Efisiensi Data Cleaning</span>
+                <span class="font-serif text-lg font-medium">Hemat 45% Waktu Tim</span>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-blue-50 border border-blue-200 text-blue-950">
+                <span class="block text-zinc-600">Proyeksi Partisipasi</span>
+                <span class="font-serif text-lg font-medium">79,2% Terbukti Akurat</span>
+              </div>
+            </div>
+          </div>
+        `
+      }
+    };
+
+    const modal = document.getElementById('projectModal');
+    const modalBackdrop = document.getElementById('modalBackdrop');
+    const modalContainer = document.getElementById('modalContainer');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalSubtitle = document.getElementById('modalSubtitle');
+    const modalCategory = document.getElementById('modalCategory');
+    const modalLogo = document.getElementById('modalLogo');
+    const modalContentText = document.getElementById('modalContentText');
+
+    function openProjectModal(key) {
+      const proj = projectsData[key];
+      if (!proj) return;
+
+      modalTitle.innerText = proj.title;
+      modalSubtitle.innerText = proj.subtitle;
+      modalCategory.innerText = proj.category;
+
+      if (proj.logoUrl) {
+        modalLogo.src = proj.logoUrl;
+        modalLogo.style.display = 'block';
+      } else {
+        modalLogo.style.display = 'none';
+      }
+
+      modalContentText.innerHTML = proj.textHtml;
+
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      setTimeout(() => {
+        modalBackdrop.classList.remove('opacity-0');
+        modalBackdrop.classList.add('opacity-100');
+        modalContainer.classList.remove('scale-95', 'opacity-0');
+        modalContainer.classList.add('scale-100', 'opacity-100');
+      }, 10);
+    }
+
+    function closeProjectModal() {
+      modalBackdrop.classList.remove('opacity-100');
+      modalBackdrop.classList.add('opacity-0');
+      modalContainer.classList.remove('scale-100', 'opacity-100');
+      modalContainer.classList.add('scale-95', 'opacity-0');
+      setTimeout(() => {
+        modal.classList.add('hidden');
+        document.body.style.overflow = '';
+      }, 250);
+    }
+
+    // 6. Lightbox Controller
+    const lightboxModal = document.getElementById('lightboxModal');
+    const lightboxBackdrop = document.getElementById('lightboxBackdrop');
+    const lightboxContainer = document.getElementById('lightboxContainer');
+    const lightboxImage = document.getElementById('lightboxImage');
+    const lightboxTitle = document.getElementById('lightboxTitle');
+    const lightboxSubtitle = document.getElementById('lightboxSubtitle');
+    const lightboxFallbackBox = document.getElementById('lightboxFallbackBox');
+    const lightboxFallbackHint = document.getElementById('lightboxFallbackHint');
+
+    function openLightbox(imgSrc, title, subtitle) {
+      lightboxTitle.innerText = title || 'Pratinjau Dokumen';
+      lightboxSubtitle.innerText = subtitle || '';
+      lightboxImage.src = imgSrc;
+      lightboxImage.style.display = 'block';
+      lightboxFallbackBox.classList.add('hidden');
+      lightboxFallbackHint.innerText = `Lampiran visual untuk "${title || 'dokumen ini'}" tersedia dalam arsip portofolio resmi.`;
+
+      lightboxModal.classList.remove('hidden');
+      setTimeout(() => {
+        lightboxBackdrop.classList.remove('opacity-0');
+        lightboxBackdrop.classList.add('opacity-100');
+        lightboxContainer.classList.remove('scale-95', 'opacity-0');
+        lightboxContainer.classList.add('scale-100', 'opacity-100');
+      }, 10);
+    }
+
+    function openCertificateModal(certFile, title, subtitle) {
+      openLightbox(certFile, title, subtitle);
+    }
+
+    function handleLightboxFallback(imgEl) {
+      imgEl.style.display = 'none';
+      lightboxFallbackBox.classList.remove('hidden');
+    }
+
+    function closeLightbox() {
+      lightboxBackdrop.classList.remove('opacity-100');
+      lightboxBackdrop.classList.add('opacity-0');
+      lightboxContainer.classList.remove('scale-100', 'opacity-100');
+      lightboxContainer.classList.add('scale-95', 'opacity-0');
+      setTimeout(() => {
+        lightboxModal.classList.add('hidden');
+      }, 200);
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        if (!lightboxModal.classList.contains('hidden')) closeLightbox();
+        else if (!modal.classList.contains('hidden')) closeProjectModal();
+      }
+    });
+
+    // 7. Profile Photo Fallback
+    const profileCandidates = ['foto-profil.jpg'];
+    let profileCandidateIdx = 0;
+    function handleProfileFallback(img) {
+      profileCandidateIdx++;
+      if (profileCandidateIdx < profileCandidates.length) {
+        img.src = profileCandidates[profileCandidateIdx];
+      } else {
+        img.style.display = 'none';
+        const defaultAvatar = document.getElementById('profileDefaultAvatar');
+        if (defaultAvatar) defaultAvatar.classList.remove('hidden');
+      }
+    }
+
+    // 8. Autoplay Video Controls (Web SIJF, Excel, Survei)
+    function initAutoplayVideo(videoId, fallbackId) {
+      const video = document.getElementById(videoId);
+      if (!video) return;
+      video.muted = true;
+      const p = video.play();
+      if (p !== undefined) {
+        p.catch(() => {});
+      }
+      if ('IntersectionObserver' in window) {
+        const obs = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting && video.paused) {
+              video.play().catch(() => {});
+            }
+          });
+        }, { threshold: 0.25 });
+        obs.observe(video);
+      }
+      if (fallbackId) {
+        setTimeout(() => {
+          if (video.readyState < 1 && (!video.currentSrc || video.networkState === HTMLMediaElement.NETWORK_NO_SOURCE || video.error)) {
+            const fb = document.getElementById(fallbackId);
+            if (fb) fb.classList.remove('hidden');
+          }
+        }, 1500);
+      }
+    }
+
+    function toggleVideoMute(videoId, iconId, textId, activeDesc) {
+      const video = document.getElementById(videoId);
+      const icon = document.getElementById(iconId);
+      const text = document.getElementById(textId);
+      if (!video) return;
+      if (video.muted) {
+        video.muted = false;
+        if (icon) icon.className = 'fa-solid fa-volume-high text-emerald-400';
+        if (text) text.innerText = 'Suara Aktif';
+        showToast('Suara Video Aktif', activeDesc);
+      } else {
+        video.muted = true;
+        if (icon) icon.className = 'fa-solid fa-volume-xmark text-amber-400';
+        if (text) text.innerText = 'Bisu (Klik Suara)';
+        showToast('Video Dibisukan', 'Mode senyap aktif');
+      }
+    }
+
+    initAutoplayVideo('inlineVideoPlayer', 'inlineVideoFallbackNotice');
+    initAutoplayVideo('excelVideoPlayer', 'excelVideoFallbackNotice');
+    initAutoplayVideo('surveyVideoPlayer', 'surveyVideoFallbackNotice');
+
+    function toggleInlineVideoSound() {
+      toggleVideoMute('inlineVideoPlayer', 'videoSoundIcon', 'videoSoundText', 'Audio demo Web SIJF sedang diputar');
+    }
+    function toggleExcelVideoSound() {
+      toggleVideoMute('excelVideoPlayer', 'excelSoundIcon', 'excelSoundText', 'Audio demo Dashboard Excel diputar');
+    }
+    function toggleSurveyVideoSound() {
+      toggleVideoMute('surveyVideoPlayer', 'surveySoundIcon', 'surveySoundText', 'Audio dokumentasi riset diputar');
+    }
+
+    function handleExcelVideoError() {
+      const v = document.getElementById('excelVideoPlayer');
+      if (!v || v.readyState < 1) document.getElementById('excelVideoFallbackNotice')?.classList.remove('hidden');
+    }
+    function handleExcelVideoLoaded() {
+      document.getElementById('excelVideoFallbackNotice')?.classList.add('hidden');
+    }
+    function handleSurveyVideoError() {
+      const v = document.getElementById('surveyVideoPlayer');
+      if (!v || v.readyState < 1) document.getElementById('surveyVideoFallbackNotice')?.classList.remove('hidden');
+    }
+    function handleSurveyVideoLoaded() {
+      document.getElementById('surveyVideoFallbackNotice')?.classList.add('hidden');
+    }
+
+    // 9. Documentary Slideshow Controller
+    let currentSlideIdx = 0;
+    const slideIntervalTime = 3500;
+    let slideTimer = null;
+
+    const slideCaptions = [
+      { title: 'BKT Kemenhub RI — Penguatan Analis Kebijakan', desc: 'Sinergi tim & koordinasi teknis pengelolaan data SDM Jabatan Fungsional.' },
+      { title: 'Otomasi Sistem Web SIJF & Dashboard Excel', desc: 'Pengembangan arsitektur data terpusat dengan Google Apps Script & Sheets.' },
+      { title: 'Riset Kuantitatif & Kolaborasi Tim', desc: 'Eksekusi pengumpulan data lapangan dan pengolahan metrik berbasis bukti.' }
+    ];
+
+    function initSlideDots() {
+      const container = document.getElementById('slideDotsContainer');
+      const slides = document.querySelectorAll('.slide-image');
+      if (!container || !slides.length) return;
+      container.innerHTML = '';
+      slides.forEach((_, idx) => {
+        const btn = document.createElement('button');
+        btn.className = idx === 0
+          ? 'slide-dot w-5 h-2 rounded-full bg-white transition-all duration-300'
+          : 'slide-dot w-2 h-2 rounded-full bg-white/40 hover:bg-white/75 transition-all duration-300';
+        btn.title = `Slide ${idx + 1}`;
+        btn.onclick = () => goToSlide(idx);
+        container.appendChild(btn);
+      });
+    }
+
+    function handleSlideError(img, idx) {
+      if (!img.dataset.retryExt) {
+        img.dataset.retryExt = 'tried';
+        if (img.src.endsWith('.jpg')) {
+          img.src = `foto-kerja-${idx + 1}.jpeg`;
+          return;
+        } else if (img.src.endsWith('.jpeg')) {
+          img.src = `foto-kerja-${idx + 1}.jpg`;
+          return;
+        }
+      }
+    }
+
+    function showSlide(index) {
+      const slides = document.querySelectorAll('.slide-image');
+      const dots = document.querySelectorAll('.slide-dot');
+      const capTitle = document.getElementById('slideCaptionTitle');
+      const capDesc = document.getElementById('slideCaptionDesc');
+      if (!slides.length) return;
+
+      const slideCount = slides.length;
+      currentSlideIdx = (index + slideCount) % slideCount;
+
+      slides.forEach((slide, idx) => {
+        if (idx === currentSlideIdx) {
+          slide.classList.remove('opacity-0');
+          slide.classList.add('opacity-100');
+        } else {
+          slide.classList.remove('opacity-100');
+          slide.classList.add('opacity-0');
+        }
+      });
+
+      dots.forEach((dot, idx) => {
+        if (idx === currentSlideIdx) {
+          dot.className = 'slide-dot w-5 h-2 rounded-full bg-white transition-all duration-300';
+        } else {
+          dot.className = 'slide-dot w-2 h-2 rounded-full bg-white/40 hover:bg-white/75 transition-all duration-300';
+        }
+      });
+
+      if (capTitle && slideCaptions[currentSlideIdx]) {
+        capTitle.innerText = slideCaptions[currentSlideIdx].title;
+      }
+      if (capDesc && slideCaptions[currentSlideIdx]) {
+        capDesc.innerText = slideCaptions[currentSlideIdx].desc;
+      }
+    }
+
+    function nextSlide() {
+      showSlide(currentSlideIdx + 1);
+    }
+
+    function prevSlide() {
+      showSlide(currentSlideIdx - 1);
+      resetSlideTimer();
+    }
+
+    function goToSlide(index) {
+      showSlide(index);
+      resetSlideTimer();
+    }
+
+    function openCurrentSlideLightbox() {
+      const slides = document.querySelectorAll('.slide-image');
+      const currentImg = slides[currentSlideIdx];
+      const cap = slideCaptions[currentSlideIdx] || {};
+      if (currentImg) {
+        openLightbox(currentImg.src, cap.title || 'Dokumentasi Aktivitas Kerja', cap.desc || '');
+      }
+    }
+
+    function resetSlideTimer() {
+      if (slideTimer) clearInterval(slideTimer);
+      slideTimer = setInterval(nextSlide, slideIntervalTime);
+    }
+
+    initSlideDots();
+    slideTimer = setInterval(nextSlide, slideIntervalTime);
+  </script>
+
+</body>
+</html>
