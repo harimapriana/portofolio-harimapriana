@@ -97,35 +97,48 @@
     <div class="w-full max-w-[1600px] mx-auto px-4 sm:px-8 lg:px-12 xl:px-16 h-14 sm:h-16 flex items-center justify-between gap-4">
 
       <a href="#hero" class="flex items-center gap-2.5 sm:gap-3 group shrink-0">
-        <div class="w-8 h-8 rounded-full bg-zinc-900 text-[#F7F5F0] flex items-center justify-center font-serif italic font-medium text-base group-hover:bg-blue-700 transition-colors">
-          H
-        </div>
+        <img src="foto-profil.jpg" alt="Harim Apriana"
+             class="w-9 h-9 rounded-full object-cover object-top ring-1 ring-stone-300 group-hover:ring-blue-700 transition-all shrink-0 bg-stone-100" />
         <div class="flex flex-col">
           <span class="font-semibold text-sm tracking-tight text-zinc-900 group-hover:text-blue-700 transition-colors">
             Harim Apriana, S.IP.
           </span>
-          <span class="hidden sm:inline-block text-[11px] text-zinc-500">
-            Analisis Data &amp; Riset Kuantitatif
+          <span class="hidden sm:inline-block text-[11px] text-zinc-500" data-i18n="brand.subtitle">
+            Portofolio Profesional
           </span>
         </div>
       </a>
 
       <nav class="hidden lg:flex items-center gap-7 text-[13px] font-medium text-zinc-600">
-        <a href="#hero" class="hover:text-zinc-950 transition-colors">Profil</a>
-        <a href="#projects-showcase" class="hover:text-zinc-950 transition-colors">Portofolio</a>
-        <a href="#experience" class="hover:text-zinc-950 transition-colors">Pengalaman</a>
-        <a href="#skills" class="hover:text-zinc-950 transition-colors">Keahlian</a>
-        <a href="#education" class="hover:text-zinc-950 transition-colors">Sertifikat</a>
-        <a href="#behind-the-scenes" class="hover:text-zinc-950 transition-colors">Dokumentasi</a>
+        <a href="#hero" class="hover:text-zinc-950 transition-colors" data-i18n="nav.profile">Profil</a>
+        <a href="#projects-showcase" class="hover:text-zinc-950 transition-colors" data-i18n="nav.portfolio">Portofolio</a>
+        <a href="#experience" class="hover:text-zinc-950 transition-colors" data-i18n="nav.experience">Pengalaman</a>
+        <a href="#skills" class="hover:text-zinc-950 transition-colors" data-i18n="nav.skills">Keahlian</a>
+        <a href="#education" class="hover:text-zinc-950 transition-colors" data-i18n="nav.certificates">Sertifikat</a>
+        <a href="#behind-the-scenes" class="hover:text-zinc-950 transition-colors" data-i18n="nav.gallery">Dokumentasi</a>
       </nav>
 
-      <!-- Mobile Menu Toggle -->
-      <button id="mobileMenuBtn" type="button" onclick="toggleMobileMenu()"
-              aria-expanded="false" aria-controls="mobileNavDrawer" aria-label="Buka menu navigasi"
-              class="lg:hidden inline-flex items-center gap-2 px-3 py-2 rounded-full bg-white border border-stone-300/90 text-xs font-semibold text-zinc-800 hover:bg-stone-100 active:scale-95 transition-all">
-        <i id="mobileMenuIcon" class="fa-solid fa-bars text-xs"></i>
-        <span>Menu</span>
-      </button>
+      <div class="flex items-center gap-2 shrink-0">
+        <!-- Language Switcher (ID | EN) -->
+        <div class="inline-flex items-center p-0.5 rounded-full bg-stone-200/80 border border-stone-300/80 text-[11px] font-semibold" role="group" aria-label="Language switch">
+          <button id="langBtnId" type="button" onclick="setLanguage('id')"
+                  class="px-2.5 py-1 rounded-full bg-zinc-900 text-white transition-all">
+            ID
+          </button>
+          <button id="langBtnEn" type="button" onclick="setLanguage('en')"
+                  class="px-2.5 py-1 rounded-full text-zinc-600 hover:text-zinc-900 transition-all">
+            EN
+          </button>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobileMenuBtn" type="button" onclick="toggleMobileMenu()"
+                aria-expanded="false" aria-controls="mobileNavDrawer" aria-label="Buka menu navigasi"
+                class="lg:hidden inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white border border-stone-300/90 text-xs font-semibold text-zinc-800 hover:bg-stone-100 active:scale-95 transition-all">
+          <i id="mobileMenuIcon" class="fa-solid fa-bars text-xs"></i>
+          <span>Menu</span>
+        </button>
+      </div>
 
     </div>
 
@@ -133,12 +146,12 @@
     <nav id="mobileNavDrawer" aria-label="Navigasi Mobile"
          class="hidden lg:hidden border-t border-stone-200/80 bg-[#F7F5F0]/95 backdrop-blur-md px-4 py-3">
       <div class="grid grid-cols-2 gap-1.5 text-xs font-medium text-zinc-700">
-        <a href="#hero" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white border border-transparent hover:border-stone-200 transition-colors">Profil</a>
-        <a href="#projects-showcase" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white border border-transparent hover:border-stone-200 transition-colors">Portofolio</a>
-        <a href="#experience" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white border border-transparent hover:border-stone-200 transition-colors">Pengalaman</a>
-        <a href="#skills" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white border border-transparent hover:border-stone-200 transition-colors">Keahlian</a>
-        <a href="#education" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white border border-transparent hover:border-stone-200 transition-colors">Sertifikat</a>
-        <a href="#behind-the-scenes" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white border border-transparent hover:border-stone-200 transition-colors">Dokumentasi</a>
+        <a href="#hero" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white border border-transparent hover:border-stone-200 transition-colors" data-i18n="nav.profile">Profil</a>
+        <a href="#projects-showcase" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white border border-transparent hover:border-stone-200 transition-colors" data-i18n="nav.portfolio">Portofolio</a>
+        <a href="#experience" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white border border-transparent hover:border-stone-200 transition-colors" data-i18n="nav.experience">Pengalaman</a>
+        <a href="#skills" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white border border-transparent hover:border-stone-200 transition-colors" data-i18n="nav.skills">Keahlian</a>
+        <a href="#education" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white border border-transparent hover:border-stone-200 transition-colors" data-i18n="nav.certificates">Sertifikat</a>
+        <a href="#behind-the-scenes" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white border border-transparent hover:border-stone-200 transition-colors" data-i18n="nav.gallery">Dokumentasi</a>
       </div>
     </nav>
   </header>
@@ -158,13 +171,27 @@
         <!-- Left Editorial Intro (8 Columns) -->
         <div class="lg:col-span-8 space-y-5 sm:space-y-6">
 
+          <!-- Opsi A: Compact Circular Avatar on Mobile Only -->
+          <div class="flex lg:hidden items-center gap-3.5 pb-1">
+            <img src="foto-profil.jpg" alt="Harim Apriana"
+                 class="w-16 h-16 rounded-full object-cover object-top ring-2 ring-white shadow-sm shrink-0 bg-stone-100"
+                 onerror="this.style.display='none'" />
+            <div class="min-w-0">
+              <div class="text-sm font-bold text-zinc-900 truncate">Harim Apriana, S.IP.</div>
+              <div class="text-xs text-zinc-600 truncate" data-i18n="hero.eduShort">Ilmu Politik — Universitas Brawijaya</div>
+              <span class="inline-block mt-1 text-[11px] font-semibold text-blue-800 bg-blue-50 px-2.5 py-0.5 rounded-full border border-blue-200/80" data-i18n="hero.gpa">
+                IPK 3,60 / 4,00
+              </span>
+            </div>
+          </div>
+
           <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-zinc-600">
             <span class="inline-flex items-center gap-2 font-medium text-emerald-800 bg-emerald-50/90 border border-emerald-200/80 px-3 py-1 rounded-full">
               <span class="relative flex h-2 w-2">
                 <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                 <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-600"></span>
               </span>
-              Terbuka untuk peluang Full-time &amp; Kontrak
+              <span data-i18n="hero.availability">Terbuka untuk peluang Full-time &amp; Kontrak</span>
             </span>
             <span class="text-stone-400 hidden sm:inline">&bull;</span>
             <span class="inline-flex items-center gap-1.5 text-zinc-500">
@@ -173,15 +200,15 @@
             </span>
           </div>
 
-          <h1 class="font-serif text-[clamp(1.75rem,4.5vw,3.25rem)] font-medium text-zinc-900 tracking-tight leading-[1.14]">
+          <h1 class="font-serif text-[clamp(1.75rem,4.5vw,3.25rem)] font-medium text-zinc-900 tracking-tight leading-[1.14]" data-i18n-html="hero.headline">
             Mengolah data mentah menjadi <em class="italic text-blue-700 font-normal">sistem yang rapi</em> dan keputusan berbasis bukti.
           </h1>
 
           <div class="text-sm sm:text-[15px] text-zinc-600 leading-relaxed space-y-3 max-w-[64ch]">
-            <p>
+            <p data-i18n-html="hero.bio1">
               Saya <strong class="text-zinc-900 font-semibold">Harim Apriana</strong>, lulusan S1 Ilmu Politik Universitas Brawijaya (IPK 3,60/4,00) dengan fokus di <strong class="text-zinc-900 font-semibold">Analisis Data</strong>, <strong class="text-zinc-900 font-semibold">Riset Kuantitatif</strong>, dan <strong class="text-zinc-900 font-semibold">Otomasi Alur Kerja</strong>.
             </p>
-            <p>
+            <p data-i18n-html="hero.bio2">
               Berpengalaman menangani siklus data dari hulu ke hilir: mulai dari merancang instrumen survei lapangan, analisis statistik dengan <strong class="text-zinc-900 font-semibold">IBM SPSS</strong>, perancangan dashboard eksekutif <strong class="text-zinc-900 font-semibold">Microsoft Excel</strong>, hingga membangun sistem informasi kepegawaian berbasis <strong class="text-zinc-900 font-semibold">Google Apps Script</strong> yang rapi dan siap digunakan tim operasional.
             </p>
           </div>
@@ -191,13 +218,13 @@
             <a href="https://wa.me/6281344590810" target="_blank" rel="noopener noreferrer"
                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold text-white bg-emerald-700 hover:bg-emerald-800 shadow-sm transition-all active:scale-95">
               <i class="fa-brands fa-whatsapp text-base"></i>
-              <span>Hubungi via WhatsApp</span>
+              <span data-i18n="hero.ctaWa">Hubungi via WhatsApp</span>
             </a>
 
             <button onclick="copyEmailToClipboard()"
                     class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold text-zinc-800 bg-white hover:bg-stone-100 border border-stone-300/90 transition-all active:scale-95">
               <i class="fa-regular fa-copy text-blue-700"></i>
-              <span>Salin Email</span>
+              <span data-i18n="hero.ctaEmail">Salin Email</span>
             </button>
 
             <a href="https://linkedin.com/in/harimapriana" target="_blank" rel="noopener noreferrer"
@@ -209,9 +236,9 @@
 
         </div>
 
-        <!-- Right Portrait Frame (4 Columns, Compact & Proportional) -->
-        <div class="lg:col-span-4">
-          <div class="bg-white p-2.5 sm:p-3 rounded-2xl sm:rounded-3xl border border-stone-200/90 shadow-sm max-w-[235px] sm:max-w-[270px] lg:max-w-[300px] w-full mx-auto lg:ml-auto">
+        <!-- Right Portrait Frame (Desktop Only: 4 Columns, Compact & Proportional) -->
+        <div class="hidden lg:block lg:col-span-4">
+          <div class="bg-white p-2.5 sm:p-3 rounded-2xl sm:rounded-3xl border border-stone-200/90 shadow-sm max-w-[300px] w-full ml-auto">
             <div class="relative aspect-square w-full rounded-xl sm:rounded-2xl overflow-hidden bg-stone-100">
               <img id="userProfileImg"
                    src="foto-profil.jpg"
@@ -226,9 +253,9 @@
             <div class="pt-2.5 pb-0.5 px-1 flex flex-wrap items-center justify-between gap-2">
               <div>
                 <div class="text-xs font-semibold text-zinc-900">Harim Apriana, S.IP.</div>
-                <div class="text-[11px] text-zinc-500">Ilmu Politik — Universitas Brawijaya</div>
+                <div class="text-[11px] text-zinc-500" data-i18n="hero.eduShort">Ilmu Politik — Universitas Brawijaya</div>
               </div>
-              <span class="text-[11px] font-semibold text-blue-800 bg-blue-50 px-2.5 py-0.5 rounded-full border border-blue-200/80 shrink-0">
+              <span class="text-[11px] font-semibold text-blue-800 bg-blue-50 px-2.5 py-0.5 rounded-full border border-blue-200/80 shrink-0" data-i18n="hero.gpa">
                 IPK 3,60 / 4,00
               </span>
             </div>
@@ -242,32 +269,32 @@
 
         <div class="lg:pr-6 space-y-1">
           <div class="font-serif text-3xl sm:text-[42px] font-medium text-blue-700 leading-none">500+</div>
-          <div class="text-xs sm:text-sm font-semibold text-zinc-900 pt-1">Data Pegawai Terotomasi</div>
-          <p class="text-[11px] sm:text-xs text-zinc-600 leading-relaxed">
+          <div class="text-xs sm:text-sm font-semibold text-zinc-900 pt-1" data-i18n="metrics.m1Title">Data Pegawai Terotomasi</div>
+          <p class="text-[11px] sm:text-xs text-zinc-600 leading-relaxed" data-i18n="metrics.m1Desc">
             Pengelolaan terpusat Jabatan Fungsional BKT Kemenhub via sistem web &amp; Google Sheets.
           </p>
         </div>
 
         <div class="lg:px-6 space-y-1">
           <div class="font-serif text-3xl sm:text-[42px] font-medium text-emerald-700 leading-none">95%</div>
-          <div class="text-xs sm:text-sm font-semibold text-zinc-900 pt-1">Waktu Pencarian Dipangkas</div>
-          <p class="text-[11px] sm:text-xs text-zinc-600 leading-relaxed">
+          <div class="text-xs sm:text-sm font-semibold text-zinc-900 pt-1" data-i18n="metrics.m2Title">Waktu Pencarian Dipangkas</div>
+          <p class="text-[11px] sm:text-xs text-zinc-600 leading-relaxed" data-i18n="metrics.m2Desc">
             Dari pencarian manual berjam-jam menjadi hitungan detik lewat relasi NIP master.
           </p>
         </div>
 
         <div class="lg:px-6 space-y-1">
           <div class="font-serif text-3xl sm:text-[42px] font-medium text-zinc-900 leading-none">90%</div>
-          <div class="text-xs sm:text-sm font-semibold text-zinc-900 pt-1">Penurunan Human Error</div>
-          <p class="text-[11px] sm:text-xs text-zinc-600 leading-relaxed">
+          <div class="text-xs sm:text-sm font-semibold text-zinc-900 pt-1" data-i18n="metrics.m3Title">Penurunan Human Error</div>
+          <p class="text-[11px] sm:text-xs text-zinc-600 leading-relaxed" data-i18n="metrics.m3Desc">
             Mencegah duplikasi data dan kesalahan pelantikan lewat validasi input otomatis (CRUD).
           </p>
         </div>
 
         <div class="lg:pl-6 space-y-1">
           <div class="font-serif text-3xl sm:text-[42px] font-medium text-blue-700 leading-none">120+</div>
-          <div class="text-xs sm:text-sm font-semibold text-zinc-900 pt-1">Responden Survei Lapangan</div>
-          <p class="text-[11px] sm:text-xs text-zinc-600 leading-relaxed">
+          <div class="text-xs sm:text-sm font-semibold text-zinc-900 pt-1" data-i18n="metrics.m4Title">Responden Survei Lapangan</div>
+          <p class="text-[11px] sm:text-xs text-zinc-600 leading-relaxed" data-i18n="metrics.m4Desc">
             120 responden riset kuantitatif tatap muka serta 30 KK survei acak tingkat kota.
           </p>
         </div>
@@ -283,12 +310,12 @@
 
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
         <div>
-          <p class="text-xs font-semibold text-blue-700 mb-1">Portofolio Pilihan</p>
-          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-zinc-900 tracking-tight">
+          <p class="text-xs font-semibold text-blue-700 mb-1" data-i18n="proj.eyebrow">Portofolio Pilihan</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-zinc-900 tracking-tight" data-i18n="proj.heading">
             Karya &amp; Demo Hasil Kerja
           </h2>
         </div>
-        <p class="text-xs sm:text-sm text-zinc-600 max-w-md">
+        <p class="text-xs sm:text-sm text-zinc-600 max-w-md" data-i18n="proj.sub">
           Cuplikan video langsung dari sistem dan proyek riset yang telah dibangun dan dijalankan di lapangan.
         </p>
       </div>
@@ -298,8 +325,8 @@
 
         <div class="flex flex-wrap items-center justify-between gap-4 border-b border-zinc-800 pb-4 sm:pb-5">
           <div>
-            <span class="text-xs font-medium text-blue-300">Proyek Utama &bull; Badan Kebijakan Transportasi Kemenhub RI</span>
-            <h3 class="font-serif text-xl sm:text-3xl font-medium text-white mt-1">
+            <span class="text-xs font-medium text-blue-300" data-i18n="proj.p1Eyebrow">Proyek Utama &bull; Badan Kebijakan Transportasi Kemenhub RI</span>
+            <h3 class="font-serif text-xl sm:text-3xl font-medium text-white mt-1" data-i18n="proj.p1Title">
               Web Sistem Informasi Jabatan Fungsional (SIJF)
             </h3>
           </div>
@@ -319,7 +346,7 @@
                       class="absolute top-2.5 right-2.5 sm:top-3 sm:right-3 px-2.5 sm:px-3 py-1.5 rounded-full bg-zinc-900/85 hover:bg-zinc-900 text-white text-[11px] sm:text-xs font-medium backdrop-blur-md border border-zinc-700 flex items-center gap-1.5 transition-all shadow-md z-10"
                       title="Klik untuk menyalakan/mematikan suara video">
                 <i id="videoSoundIcon" class="fa-solid fa-volume-xmark text-amber-400"></i>
-                <span id="videoSoundText">Aktifkan Suara</span>
+                <span id="videoSoundText" data-i18n="video.enableSound">Aktifkan Suara</span>
               </button>
 
               <div id="inlineVideoFallbackNotice" class="hidden absolute inset-0 bg-zinc-900/95 flex flex-col items-center justify-center p-6 text-center text-white space-y-2">
@@ -332,7 +359,7 @@
             <div class="flex items-center justify-between text-xs text-zinc-400 px-1">
               <span class="flex items-center gap-2 text-emerald-400 font-medium">
                 <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                Demo sistem berjalan otomatis
+                <span data-i18n="proj.autoDemo">Demo sistem berjalan otomatis</span>
               </span>
               <span>Google Apps Script &amp; Google Sheets</span>
             </div>
@@ -340,36 +367,36 @@
 
           <!-- Right Narrative (5 Columns) -->
           <div class="lg:col-span-5 space-y-5">
-            <p class="text-sm text-zinc-300 leading-relaxed">
+            <p class="text-sm text-zinc-300 leading-relaxed" data-i18n-html="proj.p1Desc">
               Aplikasi web internal yang dibangun dari nol menggunakan <strong class="text-white font-semibold">HTML, CSS, JavaScript, Google Apps Script</strong>, dan Google Sheets untuk memusatkan basis data Jabatan Fungsional beserta fitur pencarian NIP cepat dan ekspor laporan otomatis.
             </p>
 
             <div class="divide-y divide-zinc-800 border-y border-zinc-800 text-xs">
               <div class="py-3 flex items-center justify-between gap-2">
-                <span class="text-zinc-400">Kapasitas Basis Data</span>
-                <span class="font-semibold text-blue-300 text-sm">500+ Pegawai Terpusat</span>
+                <span class="text-zinc-400" data-i18n="proj.p1Row1L">Kapasitas Basis Data</span>
+                <span class="font-semibold text-blue-300 text-sm" data-i18n="proj.p1Row1R">500+ Pegawai Terpusat</span>
               </div>
               <div class="py-3 flex items-center justify-between gap-2">
-                <span class="text-zinc-400">Keamanan &amp; Validasi Input</span>
-                <span class="font-semibold text-emerald-300 text-sm">Otomatis (Anti-Duplikasi)</span>
+                <span class="text-zinc-400" data-i18n="proj.p1Row2L">Keamanan &amp; Validasi Input</span>
+                <span class="font-semibold text-emerald-300 text-sm" data-i18n="proj.p1Row2R">Otomatis (Anti-Duplikasi)</span>
               </div>
               <div class="py-3 flex items-center justify-between gap-2">
-                <span class="text-zinc-400">Laporan Bahan Paparan</span>
-                <span class="font-semibold text-white text-sm">Ekspor PDF Instan</span>
+                <span class="text-zinc-400" data-i18n="proj.p1Row3L">Laporan Bahan Paparan</span>
+                <span class="font-semibold text-white text-sm" data-i18n="proj.p1Row3R">Ekspor PDF Instan</span>
               </div>
             </div>
 
             <div class="flex flex-wrap gap-2 text-xs">
               <span class="px-3 py-1 rounded-full bg-zinc-800 text-zinc-200 border border-zinc-700">Google Apps Script</span>
-              <span class="px-3 py-1 rounded-full bg-zinc-800 text-zinc-200 border border-zinc-700">Validasi Input (CRUD)</span>
-              <span class="px-3 py-1 rounded-full bg-zinc-800 text-zinc-200 border border-zinc-700">Relasi Data NIP</span>
-              <span class="px-3 py-1 rounded-full bg-zinc-800 text-zinc-200 border border-zinc-700">Uji Coba Pengguna (UAT)</span>
+              <span class="px-3 py-1 rounded-full bg-zinc-800 text-zinc-200 border border-zinc-700" data-i18n="proj.p1Tag2">Validasi Input (CRUD)</span>
+              <span class="px-3 py-1 rounded-full bg-zinc-800 text-zinc-200 border border-zinc-700" data-i18n="proj.p1Tag3">Relasi Data NIP</span>
+              <span class="px-3 py-1 rounded-full bg-zinc-800 text-zinc-200 border border-zinc-700" data-i18n="proj.p1Tag4">Uji Coba Pengguna (UAT)</span>
             </div>
 
             <div class="pt-1">
               <button onclick="openProjectModal('proj-bkt-web')"
                       class="w-full py-2.5 px-4 rounded-full text-xs sm:text-sm font-semibold text-zinc-900 bg-white hover:bg-blue-50 transition-all flex items-center justify-center gap-2">
-                <span>Baca Studi Kasus Lengkap</span>
+                <span data-i18n="proj.readCase">Baca Studi Kasus Lengkap</span>
                 <i class="fa-solid fa-arrow-right text-xs"></i>
               </button>
             </div>
@@ -386,7 +413,7 @@
         <article class="editorial-card p-5 sm:p-6 flex flex-col justify-between space-y-5">
           <div class="space-y-4">
             <div class="flex items-center justify-between gap-2 text-xs">
-              <span class="font-semibold text-blue-700">Visualisasi &amp; Analisis Kesenjangan SDM</span>
+              <span class="font-semibold text-blue-700" data-i18n="proj.p2Cat">Visualisasi &amp; Analisis Kesenjangan SDM</span>
               <span class="text-zinc-500">BKT Kemenhub RI</span>
             </div>
 
@@ -400,7 +427,7 @@
                       class="absolute top-2.5 right-2.5 sm:top-3 sm:right-3 px-2.5 sm:px-3 py-1.5 rounded-full bg-zinc-900/85 hover:bg-zinc-900 text-white text-[11px] sm:text-xs font-medium backdrop-blur-md border border-zinc-700 flex items-center gap-1.5 transition-all shadow-md z-10"
                       title="Klik untuk menyalakan/mematikan suara video">
                 <i id="excelSoundIcon" class="fa-solid fa-volume-xmark text-amber-400"></i>
-                <span id="excelSoundText">Aktifkan Suara</span>
+                <span id="excelSoundText" data-i18n="video.enableSound">Aktifkan Suara</span>
               </button>
 
               <div id="excelVideoFallbackNotice" class="hidden absolute inset-0 bg-zinc-900/95 flex flex-col items-center justify-center p-5 text-center text-white space-y-2 z-20">
@@ -411,10 +438,10 @@
             </div>
 
             <div class="space-y-2">
-              <h3 class="font-serif text-xl sm:text-2xl font-medium text-zinc-900 leading-snug">
+              <h3 class="font-serif text-xl sm:text-2xl font-medium text-zinc-900 leading-snug" data-i18n="proj.p2Title">
                 Dashboard Excel JF Arsitektur Tiga Lapis
               </h3>
-              <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+              <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed" data-i18n="proj.p2Desc">
                 Pemetaan kebutuhan formasi dan rasio keterpenuhan SDM secara real-time melalui Raw Data terstandardisasi, Pivot Engine, serta Slicer lintas unit kerja.
               </p>
             </div>
@@ -423,17 +450,17 @@
           <div class="pt-4 border-t border-stone-200/80 flex items-center justify-between text-xs">
             <span class="text-zinc-500">COUNTIFS &bull; GETPIVOTDATA &bull; Slicer</span>
             <button onclick="openProjectModal('proj-bkt-excel')" class="font-semibold text-blue-700 hover:text-blue-800 inline-flex items-center gap-1">
-              <span>Detail Kasus</span>
+              <span data-i18n="proj.detail">Detail Kasus</span>
               <i class="fa-solid fa-arrow-right text-[11px]"></i>
             </button>
           </div>
         </article>
 
-        <!-- Proyek 3: Project : Survei Opini Publik -->
+        <!-- Proyek 3: Survei Opini Publik & Elektabilitas -->
         <article class="editorial-card p-5 sm:p-6 flex flex-col justify-between space-y-5">
           <div class="space-y-4">
             <div class="flex items-center justify-between gap-2 text-xs">
-              <span class="font-semibold text-blue-700">Riset Kuantitatif &amp; Opini Publik</span>
+              <span class="font-semibold text-blue-700" data-i18n="proj.p3Cat">Riset Kuantitatif &amp; Opini Publik</span>
               <span class="text-zinc-500">Terukur Consultant</span>
             </div>
 
@@ -447,7 +474,7 @@
                       class="absolute top-2.5 right-2.5 sm:top-3 sm:right-3 px-2.5 sm:px-3 py-1.5 rounded-full bg-zinc-900/85 hover:bg-zinc-900 text-white text-[11px] sm:text-xs font-medium backdrop-blur-md border border-zinc-700 flex items-center gap-1.5 transition-all shadow-md z-10"
                       title="Klik untuk menyalakan/mematikan suara video">
                 <i id="surveySoundIcon" class="fa-solid fa-volume-xmark text-amber-400"></i>
-                <span id="surveySoundText">Aktifkan Suara</span>
+                <span id="surveySoundText" data-i18n="video.enableSound">Aktifkan Suara</span>
               </button>
 
               <div id="surveyVideoFallbackNotice" class="hidden absolute inset-0 bg-zinc-900/95 flex flex-col items-center justify-center p-5 text-center text-white space-y-2 z-20">
@@ -458,19 +485,19 @@
             </div>
 
             <div class="space-y-2">
-              <h3 class="font-serif text-xl sm:text-2xl font-medium text-zinc-900 leading-snug">
+              <h3 class="font-serif text-xl sm:text-2xl font-medium text-zinc-900 leading-snug" data-i18n="proj.p3Title">
                 Survei Opini Publik &amp; Elektabilitas
               </h3>
-              <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+              <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed" data-i18n="proj.p3Desc">
                 Survei 120 responden tatap muka dengan kuota gender 50:50, template Google Forms berbasis variabel SPSS yang menghemat 45% waktu tim, serta proyeksi partisipasi 79,2% akurat.
               </p>
             </div>
           </div>
 
           <div class="pt-4 border-t border-stone-200/80 flex items-center justify-between text-xs">
-            <span class="text-zinc-500">120 Responden &bull; Multistage Sampling</span>
+            <span class="text-zinc-500" data-i18n="proj.p3Meta">120 Responden &bull; Multistage Sampling</span>
             <button onclick="openProjectModal('proj-terukur')" class="font-semibold text-blue-700 hover:text-blue-800 inline-flex items-center gap-1">
-              <span>Detail Kasus</span>
+              <span data-i18n="proj.detail">Detail Kasus</span>
               <i class="fa-solid fa-arrow-right text-[11px]"></i>
             </button>
           </div>
@@ -487,12 +514,12 @@
 
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
         <div>
-          <p class="text-xs font-semibold text-blue-700 mb-1">Perjalanan Karir</p>
-          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-zinc-900 tracking-tight">
+          <p class="text-xs font-semibold text-blue-700 mb-1" data-i18n="exp.eyebrow">Perjalanan Karir</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-zinc-900 tracking-tight" data-i18n="exp.heading">
             Pengalaman &amp; Kontribusi Kerja
           </h2>
         </div>
-        <p class="text-xs sm:text-sm text-zinc-600">
+        <p class="text-xs sm:text-sm text-zinc-600" data-i18n="exp.sub">
           Rekam jejak pengelolaan data, riset lapangan, dan pembangunan sistem (2024 – Sekarang).
         </p>
       </div>
@@ -502,7 +529,7 @@
         <!-- Left (4 Columns): Interactive Contribution Switcher on Warm Tinted Paper -->
         <div id="mini-dashboard" class="lg:col-span-4 bg-[#EFECE6] border border-stone-300/80 rounded-2xl sm:rounded-3xl p-4 sm:p-6 space-y-4 sm:space-y-5 lg:sticky lg:top-24">
           <div class="space-y-3">
-            <div class="text-xs font-semibold text-zinc-700">Pilih Instansi untuk Ringkasan Cepat</div>
+            <div class="text-xs font-semibold text-zinc-700" data-i18n="exp.selectOrg">Pilih Instansi untuk Ringkasan Cepat</div>
             <div class="grid grid-cols-3 gap-1.5 p-1 rounded-2xl bg-stone-200/75 text-[11px] sm:text-xs font-medium">
               <button id="tabBktBtn" onclick="switchDashboardTab('bkt')"
                       class="dash-tab py-2 px-1.5 rounded-xl bg-white text-zinc-900 font-semibold shadow-sm transition-all text-center leading-tight flex items-center justify-center min-h-[38px]">
@@ -536,28 +563,28 @@
                 </div>
                 <div>
                   <div class="flex flex-wrap items-center gap-2">
-                    <span class="text-xs font-semibold text-blue-800 bg-blue-50 px-2.5 py-0.5 rounded-full border border-blue-200">
+                    <span class="text-xs font-semibold text-blue-800 bg-blue-50 px-2.5 py-0.5 rounded-full border border-blue-200" data-i18n="exp.r1Period">
                       Posisi Saat Ini &bull; Agu 2026 – Sekarang
                     </span>
                   </div>
                   <h3 class="text-lg sm:text-xl font-bold text-zinc-900 mt-1.5">HR Data Analyst (Intern)</h3>
-                  <p class="text-xs sm:text-sm text-zinc-600 font-medium">Badan Kebijakan Transportasi — Kemenhub RI, Jakarta Pusat</p>
+                  <p class="text-xs sm:text-sm text-zinc-600 font-medium" data-i18n="exp.r1Org">Badan Kebijakan Transportasi — Kemenhub RI, Jakarta Pusat</p>
                 </div>
               </div>
             </div>
 
             <!-- Key Impact Highlights -->
             <div class="flex flex-wrap gap-2 text-xs">
-              <span class="px-3 py-1 rounded-full bg-blue-50 text-blue-800 font-semibold border border-blue-200/80">500+ Pegawai Terotomasi</span>
-              <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 font-semibold border border-emerald-200/80">95% Pencarian Lebih Cepat</span>
-              <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 font-semibold border border-emerald-200/80">90% Reduksi Error</span>
-              <span class="px-3 py-1 rounded-full bg-stone-100 text-zinc-800 font-medium border border-stone-200">Dashboard Excel 3 Lapis</span>
+              <span class="px-3 py-1 rounded-full bg-blue-50 text-blue-800 font-semibold border border-blue-200/80" data-i18n="exp.r1Pill1">500+ Pegawai Terotomasi</span>
+              <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 font-semibold border border-emerald-200/80" data-i18n="exp.r1Pill2">95% Pencarian Lebih Cepat</span>
+              <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 font-semibold border border-emerald-200/80" data-i18n="exp.r1Pill3">90% Reduksi Error</span>
+              <span class="px-3 py-1 rounded-full bg-stone-100 text-zinc-800 font-medium border border-stone-200" data-i18n="exp.r1Pill4">Dashboard Excel 3 Lapis</span>
             </div>
 
             <ul class="text-xs sm:text-sm text-zinc-700 leading-relaxed space-y-2 list-disc list-outside ml-4 max-w-[75ch]">
-              <li>Membangun Web SIJF dari nol (HTML, CSS, JS, Apps Script, Google Sheets) untuk mengotomasi <strong class="text-zinc-900 font-semibold">500+ data pegawai JF</strong> dan memangkas waktu pencarian tim hingga <strong class="text-zinc-900 font-semibold">95%</strong>.</li>
-              <li>Menurunkan risiko kesalahan input hingga <strong class="text-zinc-900 font-semibold">90%</strong> melalui validasi input otomatis (CRUD), sinkronisasi NIP master, dan pemicu proses terjadwal.</li>
-              <li>Merancang Dashboard Excel 3 lapis (Raw Data, Pivot Engine, Dashboard) untuk memantau kesenjangan formasi SDM secara langsung bersama pimpinan.</li>
+              <li data-i18n-html="exp.r1B1">Membangun Web SIJF dari nol (HTML, CSS, JS, Apps Script, Google Sheets) untuk mengotomasi <strong class="text-zinc-900 font-semibold">500+ data pegawai JF</strong> dan memangkas waktu pencarian tim hingga <strong class="text-zinc-900 font-semibold">95%</strong>.</li>
+              <li data-i18n-html="exp.r1B2">Menurunkan risiko kesalahan input hingga <strong class="text-zinc-900 font-semibold">90%</strong> melalui validasi input otomatis (CRUD), sinkronisasi NIP master, dan pemicu proses terjadwal.</li>
+              <li data-i18n="exp.r1B3">Merancang Dashboard Excel 3 lapis (Raw Data, Pivot Engine, Dashboard) untuk memantau kesenjangan formasi SDM secara langsung bersama pimpinan.</li>
             </ul>
           </div>
 
@@ -572,7 +599,7 @@
                   <span class="text-xs font-semibold text-zinc-600 bg-stone-100 px-2.5 py-0.5 rounded-full border border-stone-200">
                     Jan 2025 – Jun 2025
                   </span>
-                  <h3 class="text-lg sm:text-xl font-bold text-zinc-900 mt-1.5">Asisten Peneliti Magang</h3>
+                  <h3 class="text-lg sm:text-xl font-bold text-zinc-900 mt-1.5" data-i18n="exp.r2Title">Asisten Peneliti Magang</h3>
                   <p class="text-xs sm:text-sm text-zinc-600 font-medium">Terukur Research Consultant, Malang</p>
                 </div>
               </div>
@@ -580,15 +607,15 @@
 
             <!-- Key Impact Highlights -->
             <div class="flex flex-wrap gap-2 text-xs">
-              <span class="px-3 py-1 rounded-full bg-blue-50 text-blue-800 font-semibold border border-blue-200/80">120 Responden (50:50)</span>
-              <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 font-semibold border border-emerald-200/80">45% Olah Data Lebih Cepat</span>
-              <span class="px-3 py-1 rounded-full bg-stone-100 text-zinc-800 font-semibold border border-stone-200">79,2% Proyeksi Akurat</span>
+              <span class="px-3 py-1 rounded-full bg-blue-50 text-blue-800 font-semibold border border-blue-200/80" data-i18n="exp.r2Pill1">120 Responden (50:50)</span>
+              <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 font-semibold border border-emerald-200/80" data-i18n="exp.r2Pill2">45% Olah Data Lebih Cepat</span>
+              <span class="px-3 py-1 rounded-full bg-stone-100 text-zinc-800 font-semibold border border-stone-200" data-i18n="exp.r2Pill3">79,2% Proyeksi Akurat</span>
             </div>
 
             <ul class="text-xs sm:text-sm text-zinc-700 leading-relaxed space-y-2 list-disc list-outside ml-4 max-w-[75ch]">
-              <li>Menjalankan riset kuantitatif 120 responden dengan kuota gender 50:50 menggunakan Multistage Random Sampling tatap muka.</li>
-              <li>Mempercepat pengolahan data tim sebesar <strong class="text-zinc-900 font-semibold">45%</strong> lewat template Google Forms adaptif yang selaras dengan variabel SPSS.</li>
-              <li>Menghasilkan proyeksi tingkat partisipasi <strong class="text-zinc-900 font-semibold">79,2% yang terbukti akurat</strong> dan memaparkan temuan isu lewat presentasi eksekutif.</li>
+              <li data-i18n="exp.r2B1">Menjalankan riset kuantitatif 120 responden dengan kuota gender 50:50 menggunakan Multistage Random Sampling tatap muka.</li>
+              <li data-i18n-html="exp.r2B2">Mempercepat pengolahan data tim sebesar <strong class="text-zinc-900 font-semibold">45%</strong> lewat template Google Forms adaptif yang selaras dengan variabel SPSS.</li>
+              <li data-i18n-html="exp.r2B3">Menghasilkan proyeksi tingkat partisipasi <strong class="text-zinc-900 font-semibold">79,2% yang terbukti akurat</strong> dan memaparkan temuan isu lewat presentasi eksekutif.</li>
             </ul>
           </div>
 
@@ -603,7 +630,7 @@
                   <span class="text-xs font-semibold text-emerald-800 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200">
                     Mar 2024 – Jun 2024
                   </span>
-                  <h3 class="text-lg sm:text-xl font-bold text-zinc-900 mt-1.5">Enumerator Lapangan</h3>
+                  <h3 class="text-lg sm:text-xl font-bold text-zinc-900 mt-1.5" data-i18n="exp.r3Title">Enumerator Lapangan</h3>
                   <p class="text-xs sm:text-sm text-zinc-600 font-medium">Litbang Times Indonesia, Malang</p>
                 </div>
               </div>
@@ -611,14 +638,14 @@
 
             <!-- Key Impact Highlights -->
             <div class="flex flex-wrap gap-2 text-xs">
-              <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 font-semibold border border-emerald-200/80">100% Validitas Data</span>
-              <span class="px-3 py-1 rounded-full bg-stone-100 text-zinc-800 font-semibold border border-stone-200">30 Kepala Keluarga (RT/KK)</span>
-              <span class="px-3 py-1 rounded-full bg-stone-100 text-zinc-800 font-medium border border-stone-200">Prosedur Kish Grid</span>
+              <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 font-semibold border border-emerald-200/80" data-i18n="exp.r3Pill1">100% Validitas Data</span>
+              <span class="px-3 py-1 rounded-full bg-stone-100 text-zinc-800 font-semibold border border-stone-200" data-i18n="exp.r3Pill2">30 Kepala Keluarga (RT/KK)</span>
+              <span class="px-3 py-1 rounded-full bg-stone-100 text-zinc-800 font-medium border border-stone-200" data-i18n="exp.r3Pill3">Prosedur Kish Grid</span>
             </div>
 
             <ul class="text-xs sm:text-sm text-zinc-700 leading-relaxed space-y-2 list-disc list-outside ml-4 max-w-[75ch]">
-              <li>Mengumpulkan data primer 30 kepala keluarga tingkat kota dengan <strong class="text-zinc-900 font-semibold">validitas 100%</strong> melalui penarikan sampel acak berjenjang hingga tingkat RT/KK.</li>
-              <li>Menjaga objektivitas pemilihan responden melalui metode seleksi acak terstandar (<strong class="text-zinc-900 font-semibold">Kish Grid</strong>) dan kelengkapan berita acara lapangan.</li>
+              <li data-i18n-html="exp.r3B1">Mengumpulkan data primer 30 kepala keluarga tingkat kota dengan <strong class="text-zinc-900 font-semibold">validitas 100%</strong> melalui penarikan sampel acak berjenjang hingga tingkat RT/KK.</li>
+              <li data-i18n-html="exp.r3B2">Menjaga objektivitas pemilihan responden melalui metode seleksi acak terstandar (<strong class="text-zinc-900 font-semibold">Kish Grid</strong>) dan kelengkapan berita acara lapangan.</li>
             </ul>
           </div>
 
@@ -635,12 +662,12 @@
 
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
         <div>
-          <p class="text-xs font-semibold text-blue-700 mb-1">Kompetensi Utama</p>
-          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-zinc-900 tracking-tight">
+          <p class="text-xs font-semibold text-blue-700 mb-1" data-i18n="skills.eyebrow">Kompetensi Utama</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-zinc-900 tracking-tight" data-i18n="skills.heading">
             Keahlian &amp; Alat Kerja
           </h2>
         </div>
-        <p class="text-xs sm:text-sm text-zinc-600">Siap diterapkan langsung dalam pekerjaan sehari-hari.</p>
+        <p class="text-xs sm:text-sm text-zinc-600" data-i18n="skills.sub">Siap diterapkan langsung dalam pekerjaan sehari-hari.</p>
       </div>
 
       <div class="border-y border-stone-300/80 py-6 sm:py-8 grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-0 divide-y md:divide-y-0 md:divide-x divide-stone-300/70 [&>div]:pt-6 [&>div:first-child]:pt-0 md:[&>div]:pt-0">
@@ -652,11 +679,11 @@
               <i class="fa-solid fa-chart-line"></i>
             </span>
             <div>
-              <h3 class="text-base font-bold text-zinc-900">Analisis Data &amp; Visualisasi</h3>
-              <p class="text-xs text-zinc-500">Spreadsheet &amp; Statistik Inferensial</p>
+              <h3 class="text-base font-bold text-zinc-900" data-i18n="skills.s1Title">Analisis Data &amp; Visualisasi</h3>
+              <p class="text-xs text-zinc-500" data-i18n="skills.s1Sub">Spreadsheet &amp; Statistik Inferensial</p>
             </div>
           </div>
-          <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+          <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed" data-i18n="skills.s1Desc">
             Pengolahan data tabular tingkat lanjut, uji asumsi klasik &amp; regresi linear OLS, serta perancangan dashboard analitik satu layar yang mudah dibaca pimpinan.
           </p>
           <div class="flex flex-wrap gap-1.5 text-xs pt-1">
@@ -675,11 +702,11 @@
               <i class="fa-solid fa-code"></i>
             </span>
             <div>
-              <h3 class="text-base font-bold text-zinc-900">Rekayasa Sistem &amp; Otomasi</h3>
-              <p class="text-xs text-zinc-500">Aplikasi Web &amp; Alur Kerja Otomatis</p>
+              <h3 class="text-base font-bold text-zinc-900" data-i18n="skills.s2Title">Rekayasa Sistem &amp; Otomasi</h3>
+              <p class="text-xs text-zinc-500" data-i18n="skills.s2Sub">Aplikasi Web &amp; Alur Kerja Otomatis</p>
             </div>
           </div>
-          <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+          <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed" data-i18n="skills.s2Desc">
             Membangun sistem informasi web mandiri dari nol, menghubungkan form input ke database cloud tanpa server, serta otomasi laporan PDF sekali klik.
           </p>
           <div class="flex flex-wrap gap-1.5 text-xs pt-1">
@@ -699,11 +726,11 @@
               <i class="fa-solid fa-clipboard-list"></i>
             </span>
             <div>
-              <h3 class="text-base font-bold text-zinc-900">Metodologi Riset &amp; Kebijakan</h3>
-              <p class="text-xs text-zinc-500">Sampling Ilmiah &amp; Administrasi</p>
+              <h3 class="text-base font-bold text-zinc-900" data-i18n="skills.s3Title">Metodologi Riset &amp; Kebijakan</h3>
+              <p class="text-xs text-zinc-500" data-i18n="skills.s3Sub">Sampling Ilmiah &amp; Administrasi</p>
             </div>
           </div>
-          <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+          <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed" data-i18n="skills.s3Desc">
             Penarikan sampel probabilitas objektif, pengendalian validitas responden lapangan, pembersihan data primer, serta penyusunan naskah kebijakan dan SOP perkantoran.
           </p>
           <div class="flex flex-wrap gap-1.5 text-xs pt-1">
@@ -727,12 +754,12 @@
 
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
         <div>
-          <p class="text-xs font-semibold text-emerald-700 mb-1">Kualifikasi Akademik</p>
-          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-zinc-900 tracking-tight">
+          <p class="text-xs font-semibold text-emerald-700 mb-1" data-i18n="edu.eyebrow">Kualifikasi Akademik</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-zinc-900 tracking-tight" data-i18n="edu.heading">
             Pendidikan &amp; Sertifikat Pelatihan
           </h2>
         </div>
-        <span class="text-xs sm:text-sm text-zinc-500">Klik kartu sertifikat untuk memperbesar</span>
+        <span class="text-xs sm:text-sm text-zinc-500" data-i18n="edu.hint">Klik kartu sertifikat untuk memperbesar</span>
       </div>
 
       <!-- Education Full-Width Banner -->
@@ -743,14 +770,14 @@
             <div class="flex flex-wrap items-center gap-2">
               <h3 class="text-base sm:text-lg font-bold text-zinc-900">Universitas Brawijaya</h3>
               <span class="text-xs text-zinc-400 hidden sm:inline">&bull;</span>
-              <span class="text-xs sm:text-sm text-zinc-600 font-medium">Sarjana Ilmu Politik (S.IP.) &bull; Agu 2022 – Jun 2026</span>
+              <span class="text-xs sm:text-sm text-zinc-600 font-medium" data-i18n="edu.degree">Sarjana Ilmu Politik (S.IP.) &bull; Agu 2022 – Jun 2026</span>
             </div>
-            <p class="text-xs sm:text-sm text-zinc-600 mt-1">
+            <p class="text-xs sm:text-sm text-zinc-600 mt-1" data-i18n="edu.focus">
               Fokus Studi: Metodologi Riset Kuantitatif, Analisis Perilaku Pemilih, Kebijakan Publik, dan Pengolahan Data Sosial-Politik.
             </p>
           </div>
         </div>
-        <span class="text-xs sm:text-sm font-semibold text-blue-800 bg-blue-50 px-4 py-1.5 rounded-full border border-blue-200 shrink-0 self-start md:self-center">
+        <span class="text-xs sm:text-sm font-semibold text-blue-800 bg-blue-50 px-4 py-1.5 rounded-full border border-blue-200 shrink-0 self-start md:self-center" data-i18n="hero.gpa">
           IPK 3,60 / 4,00
         </span>
       </div>
@@ -829,14 +856,14 @@
 
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
         <div>
-          <p class="text-xs font-semibold text-blue-700 mb-1">Dokumentasi Kegiatan</p>
-          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-zinc-900 tracking-tight">
+          <p class="text-xs font-semibold text-blue-700 mb-1" data-i18n="gal.eyebrow">Dokumentasi Kegiatan</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-zinc-900 tracking-tight" data-i18n="gal.heading">
             Aktivitas Kerja &amp; Kolaborasi Tim
           </h2>
         </div>
         <button onclick="openCurrentSlideLightbox()" class="self-start sm:self-auto text-xs font-semibold text-zinc-700 hover:text-blue-700 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white border border-stone-300/80 transition-colors">
           <i class="fa-solid fa-expand text-[11px]"></i>
-          <span>Lihat Foto Penuh</span>
+          <span data-i18n="gal.viewFull">Lihat Foto Penuh</span>
         </button>
       </div>
 
@@ -902,11 +929,11 @@
     <section id="contact-cta" class="scroll-mt-24">
       <div class="editorial-card bg-[#EFECE6] border-stone-300/80 p-6 sm:p-9 lg:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
         <div class="space-y-2 max-w-2xl">
-          <p class="text-xs font-semibold text-blue-700">Siap Bergabung &amp; Berkontribusi</p>
-          <h2 class="font-serif text-2xl sm:text-3xl font-medium text-zinc-900 tracking-tight leading-snug">
+          <p class="text-xs font-semibold text-blue-700" data-i18n="cta.eyebrow">Siap Bergabung &amp; Berkontribusi</p>
+          <h2 class="font-serif text-2xl sm:text-3xl font-medium text-zinc-900 tracking-tight leading-snug" data-i18n="cta.heading">
             Membutuhkan Analis Data, Riset, atau Pengelola Sistem SDM?
           </h2>
-          <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+          <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed" data-i18n="cta.sub">
             Saya terbuka untuk diskusi peluang kerja Full-time, Kontrak, maupun proyek riset. Domisili fleksibel (Malang / Jakarta) dan siap berkolaborasi segera.
           </p>
         </div>
@@ -915,13 +942,13 @@
           <a href="https://wa.me/6281344590810" target="_blank" rel="noopener noreferrer"
              class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold text-white bg-emerald-700 hover:bg-emerald-800 shadow-sm transition-all active:scale-95">
             <i class="fa-brands fa-whatsapp text-base"></i>
-            <span>Chat WhatsApp</span>
+            <span data-i18n="cta.wa">Chat WhatsApp</span>
           </a>
 
           <button onclick="copyEmailToClipboard()"
                   class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold text-zinc-800 bg-white hover:bg-stone-100 border border-stone-300/90 transition-all active:scale-95">
             <i class="fa-regular fa-copy text-blue-700"></i>
-            <span>Salin Email</span>
+            <span data-i18n="hero.ctaEmail">Salin Email</span>
           </button>
 
           <a href="https://linkedin.com/in/harimapriana" target="_blank" rel="noopener noreferrer"
@@ -949,7 +976,7 @@
       <span class="text-stone-400">&bull;</span>
       <a href="mailto:harimapriana15@gmail.com" class="hover:text-blue-700 transition-colors">harimapriana15@gmail.com</a>
       <span class="text-stone-400">&bull;</span>
-      <a href="#hero" class="hover:text-zinc-900 font-semibold transition-colors">Kembali ke Atas &uarr;</a>
+      <a href="#hero" class="hover:text-zinc-900 font-semibold transition-colors" data-i18n="footer.top">Kembali ke Atas &uarr;</a>
     </div>
   </footer>
 
@@ -1642,6 +1669,248 @@
 
     initSlideDots();
     slideTimer = setInterval(nextSlide, slideIntervalTime);
+
+    // 10. Bilingual Switcher (ID | EN)
+    const i18nDict = {
+      id: {
+        'brand.subtitle': 'Portofolio Profesional',
+        'nav.profile': 'Profil',
+        'nav.portfolio': 'Portofolio',
+        'nav.experience': 'Pengalaman',
+        'nav.skills': 'Keahlian',
+        'nav.certificates': 'Sertifikat',
+        'nav.gallery': 'Dokumentasi',
+        'hero.eduShort': 'Ilmu Politik — Universitas Brawijaya',
+        'hero.gpa': 'IPK 3,60 / 4,00',
+        'hero.availability': 'Terbuka untuk peluang Full-time & Kontrak',
+        'hero.headline': 'Mengolah data mentah menjadi <em class="italic text-blue-700 font-normal">sistem yang rapi</em> dan keputusan berbasis bukti.',
+        'hero.bio1': 'Saya <strong class="text-zinc-900 font-semibold">Harim Apriana</strong>, lulusan S1 Ilmu Politik Universitas Brawijaya (IPK 3,60/4,00) dengan fokus di <strong class="text-zinc-900 font-semibold">Analisis Data</strong>, <strong class="text-zinc-900 font-semibold">Riset Kuantitatif</strong>, dan <strong class="text-zinc-900 font-semibold">Otomasi Alur Kerja</strong>.',
+        'hero.bio2': 'Berpengalaman menangani siklus data dari hulu ke hilir: mulai dari merancang instrumen survei lapangan, analisis statistik dengan <strong class="text-zinc-900 font-semibold">IBM SPSS</strong>, perancangan dashboard eksekutif <strong class="text-zinc-900 font-semibold">Microsoft Excel</strong>, hingga membangun sistem informasi kepegawaian berbasis <strong class="text-zinc-900 font-semibold">Google Apps Script</strong> yang rapi dan siap digunakan tim operasional.',
+        'hero.ctaWa': 'Hubungi via WhatsApp',
+        'hero.ctaEmail': 'Salin Email',
+        'metrics.m1Title': 'Data Pegawai Terotomasi',
+        'metrics.m1Desc': 'Pengelolaan terpusat Jabatan Fungsional BKT Kemenhub via sistem web & Google Sheets.',
+        'metrics.m2Title': 'Waktu Pencarian Dipangkas',
+        'metrics.m2Desc': 'Dari pencarian manual berjam-jam menjadi hitungan detik lewat relasi NIP master.',
+        'metrics.m3Title': 'Penurunan Human Error',
+        'metrics.m3Desc': 'Mencegah duplikasi data dan kesalahan pelantikan lewat validasi input otomatis (CRUD).',
+        'metrics.m4Title': 'Responden Survei Lapangan',
+        'metrics.m4Desc': '120 responden riset kuantitatif tatap muka serta 30 KK survei acak tingkat kota.',
+        'proj.eyebrow': 'Portofolio Pilihan',
+        'proj.heading': 'Karya & Demo Hasil Kerja',
+        'proj.sub': 'Cuplikan video langsung dari sistem dan proyek riset yang telah dibangun dan dijalankan di lapangan.',
+        'proj.p1Eyebrow': 'Proyek Utama • Badan Kebijakan Transportasi Kemenhub RI',
+        'proj.p1Title': 'Web Sistem Informasi Jabatan Fungsional (SIJF)',
+        'proj.autoDemo': 'Demo sistem berjalan otomatis',
+        'proj.p1Desc': 'Aplikasi web internal yang dibangun dari nol menggunakan <strong class="text-white font-semibold">HTML, CSS, JavaScript, Google Apps Script</strong>, dan Google Sheets untuk memusatkan basis data Jabatan Fungsional beserta fitur pencarian NIP cepat dan ekspor laporan otomatis.',
+        'proj.p1Row1L': 'Kapasitas Basis Data',
+        'proj.p1Row1R': '500+ Pegawai Terpusat',
+        'proj.p1Row2L': 'Keamanan & Validasi Input',
+        'proj.p1Row2R': 'Otomatis (Anti-Duplikasi)',
+        'proj.p1Row3L': 'Laporan Bahan Paparan',
+        'proj.p1Row3R': 'Ekspor PDF Instan',
+        'proj.p1Tag2': 'Validasi Input (CRUD)',
+        'proj.p1Tag3': 'Relasi Data NIP',
+        'proj.p1Tag4': 'Uji Coba Pengguna (UAT)',
+        'proj.readCase': 'Baca Studi Kasus Lengkap',
+        'proj.p2Cat': 'Visualisasi & Analisis Kesenjangan SDM',
+        'proj.p2Title': 'Dashboard Excel JF Arsitektur Tiga Lapis',
+        'proj.p2Desc': 'Pemetaan kebutuhan formasi dan rasio keterpenuhan SDM secara real-time melalui Raw Data terstandardisasi, Pivot Engine, serta Slicer lintas unit kerja.',
+        'proj.p3Cat': 'Riset Kuantitatif & Opini Publik',
+        'proj.p3Title': 'Survei Opini Publik & Elektabilitas',
+        'proj.p3Desc': 'Survei 120 responden tatap muka dengan kuota gender 50:50, template Google Forms berbasis variabel SPSS yang menghemat 45% waktu tim, serta proyeksi partisipasi 79,2% akurat.',
+        'proj.p3Meta': '120 Responden • Multistage Sampling',
+        'proj.detail': 'Detail Kasus',
+        'video.enableSound': 'Aktifkan Suara',
+        'exp.eyebrow': 'Perjalanan Karir',
+        'exp.heading': 'Pengalaman & Kontribusi Kerja',
+        'exp.sub': 'Rekam jejak pengelolaan data, riset lapangan, dan pembangunan sistem (2024 – Sekarang).',
+        'exp.selectOrg': 'Pilih Instansi untuk Ringkasan Cepat',
+        'exp.r1Period': 'Posisi Saat Ini • Agu 2026 – Sekarang',
+        'exp.r1Org': 'Badan Kebijakan Transportasi — Kemenhub RI, Jakarta Pusat',
+        'exp.r1Pill1': '500+ Pegawai Terotomasi',
+        'exp.r1Pill2': '95% Pencarian Lebih Cepat',
+        'exp.r1Pill3': '90% Reduksi Error',
+        'exp.r1Pill4': 'Dashboard Excel 3 Lapis',
+        'exp.r1B1': 'Membangun Web SIJF dari nol (HTML, CSS, JS, Apps Script, Google Sheets) untuk mengotomasi <strong class="text-zinc-900 font-semibold">500+ data pegawai JF</strong> dan memangkas waktu pencarian tim hingga <strong class="text-zinc-900 font-semibold">95%</strong>.',
+        'exp.r1B2': 'Menurunkan risiko kesalahan input hingga <strong class="text-zinc-900 font-semibold">90%</strong> melalui validasi input otomatis (CRUD), sinkronisasi NIP master, dan pemicu proses terjadwal.',
+        'exp.r1B3': 'Merancang Dashboard Excel 3 lapis (Raw Data, Pivot Engine, Dashboard) untuk memantau kesenjangan formasi SDM secara langsung bersama pimpinan.',
+        'exp.r2Title': 'Asisten Peneliti Magang',
+        'exp.r2Pill1': '120 Responden (50:50)',
+        'exp.r2Pill2': '45% Olah Data Lebih Cepat',
+        'exp.r2Pill3': '79,2% Proyeksi Akurat',
+        'exp.r2B1': 'Menjalankan riset kuantitatif 120 responden dengan kuota gender 50:50 menggunakan Multistage Random Sampling tatap muka.',
+        'exp.r2B2': 'Mempercepat pengolahan data tim sebesar <strong class="text-zinc-900 font-semibold">45%</strong> lewat template Google Forms adaptif yang selaras dengan variabel SPSS.',
+        'exp.r2B3': 'Menghasilkan proyeksi tingkat partisipasi <strong class="text-zinc-900 font-semibold">79,2% yang terbukti akurat</strong> dan memaparkan temuan isu lewat presentasi eksekutif.',
+        'exp.r3Title': 'Enumerator Lapangan',
+        'exp.r3Pill1': '100% Validitas Data',
+        'exp.r3Pill2': '30 Kepala Keluarga (RT/KK)',
+        'exp.r3Pill3': 'Prosedur Kish Grid',
+        'exp.r3B1': 'Mengumpulkan data primer 30 kepala keluarga tingkat kota dengan <strong class="text-zinc-900 font-semibold">validitas 100%</strong> melalui penarikan sampel acak berjenjang hingga tingkat RT/KK.',
+        'exp.r3B2': 'Menjaga objektivitas pemilihan responden melalui metode seleksi acak terstandar (<strong class="text-zinc-900 font-semibold">Kish Grid</strong>) dan kelengkapan berita acara lapangan.',
+        'skills.eyebrow': 'Kompetensi Utama',
+        'skills.heading': 'Keahlian & Alat Kerja',
+        'skills.sub': 'Siap diterapkan langsung dalam pekerjaan sehari-hari.',
+        'skills.s1Title': 'Analisis Data & Visualisasi',
+        'skills.s1Sub': 'Spreadsheet & Statistik Inferensial',
+        'skills.s1Desc': 'Pengolahan data tabular tingkat lanjut, uji asumsi klasik & regresi linear OLS, serta perancangan dashboard analitik satu layar yang mudah dibaca pimpinan.',
+        'skills.s2Title': 'Rekayasa Sistem & Otomasi',
+        'skills.s2Sub': 'Aplikasi Web & Alur Kerja Otomatis',
+        'skills.s2Desc': 'Membangun sistem informasi web mandiri dari nol, menghubungkan form input ke database cloud tanpa server, serta otomasi laporan PDF sekali klik.',
+        'skills.s3Title': 'Metodologi Riset & Kebijakan',
+        'skills.s3Sub': 'Sampling Ilmiah & Administrasi',
+        'skills.s3Desc': 'Penarikan sampel probabilitas objektif, pengendalian validitas responden lapangan, pembersihan data primer, serta penyusunan naskah kebijakan dan SOP perkantoran.',
+        'edu.eyebrow': 'Kualifikasi Akademik',
+        'edu.heading': 'Pendidikan & Sertifikat Pelatihan',
+        'edu.hint': 'Klik kartu sertifikat untuk memperbesar',
+        'edu.degree': 'Sarjana Ilmu Politik (S.IP.) • Agu 2022 – Jun 2026',
+        'edu.focus': 'Fokus Studi: Metodologi Riset Kuantitatif, Analisis Perilaku Pemilih, Kebijakan Publik, dan Pengolahan Data Sosial-Politik.',
+        'gal.eyebrow': 'Dokumentasi Kegiatan',
+        'gal.heading': 'Aktivitas Kerja & Kolaborasi Tim',
+        'gal.viewFull': 'Lihat Foto Penuh',
+        'cta.eyebrow': 'Siap Bergabung & Berkontribusi',
+        'cta.heading': 'Membutuhkan Analis Data, Riset, atau Pengelola Sistem SDM?',
+        'cta.sub': 'Saya terbuka untuk diskusi peluang kerja Full-time, Kontrak, maupun proyek riset. Domisili fleksibel (Malang / Jakarta) dan siap berkolaborasi segera.',
+        'cta.wa': 'Chat WhatsApp',
+        'footer.top': 'Kembali ke Atas ↑'
+      },
+      en: {
+        'brand.subtitle': 'Professional Portfolio',
+        'nav.profile': 'Profile',
+        'nav.portfolio': 'Portfolio',
+        'nav.experience': 'Experience',
+        'nav.skills': 'Skills',
+        'nav.certificates': 'Certificates',
+        'nav.gallery': 'Gallery',
+        'hero.eduShort': 'Political Science — Brawijaya University',
+        'hero.gpa': 'GPA 3.60 / 4.00',
+        'hero.availability': 'Open to Full-time & Contract opportunities',
+        'hero.headline': 'Turning raw data into <em class="italic text-blue-700 font-normal">structured systems</em> and evidence-based decisions.',
+        'hero.bio1': 'I am <strong class="text-zinc-900 font-semibold">Harim Apriana</strong>, a Political Science graduate from Universitas Brawijaya (GPA 3.60/4.00) specializing in <strong class="text-zinc-900 font-semibold">Data Analysis</strong>, <strong class="text-zinc-900 font-semibold">Quantitative Research</strong>, and <strong class="text-zinc-900 font-semibold">Workflow Automation</strong>.',
+        'hero.bio2': 'Experienced across the end-to-end data lifecycle: designing field survey instruments, statistical modeling in <strong class="text-zinc-900 font-semibold">IBM SPSS</strong>, building executive <strong class="text-zinc-900 font-semibold">Microsoft Excel</strong> dashboards, and developing <strong class="text-zinc-900 font-semibold">Google Apps Script</strong> HR web applications ready for daily operations.',
+        'hero.ctaWa': 'Chat via WhatsApp',
+        'hero.ctaEmail': 'Copy Email',
+        'metrics.m1Title': 'Automated HR Records',
+        'metrics.m1Desc': 'Centralized Functional Position (JF) database at Ministry of Transportation via web & Google Sheets.',
+        'metrics.m2Title': 'Faster Data Lookup',
+        'metrics.m2Desc': 'Reduced manual multi-hour searches to seconds using master NIP relational mapping.',
+        'metrics.m3Title': 'Human Error Reduction',
+        'metrics.m3Desc': 'Prevented duplicate records and appointment errors through automated input validation (CRUD).',
+        'metrics.m4Title': 'Field Survey Respondents',
+        'metrics.m4Desc': '120 face-to-face quantitative survey respondents plus 30 city-level random households.',
+        'proj.eyebrow': 'Selected Works',
+        'proj.heading': 'Projects & Live Demos',
+        'proj.sub': 'Direct video walkthroughs of internal systems and field research projects built and deployed in practice.',
+        'proj.p1Eyebrow': 'Flagship Project • Transport Policy Agency, Ministry of Transportation RI',
+        'proj.p1Title': 'Functional Position Information System (Web SIJF)',
+        'proj.autoDemo': 'Auto-playing live system demo',
+        'proj.p1Desc': 'An internal web application built from scratch using <strong class="text-white font-semibold">HTML, CSS, JavaScript, Google Apps Script</strong>, and Google Sheets to centralize HR records with instant NIP search and automated PDF reporting.',
+        'proj.p1Row1L': 'Database Capacity',
+        'proj.p1Row1R': '500+ Centralized Records',
+        'proj.p1Row2L': 'Input Validation & Safety',
+        'proj.p1Row2R': 'Automated (Anti-Duplicate)',
+        'proj.p1Row3L': 'Executive Reporting',
+        'proj.p1Row3R': 'Instant PDF Export',
+        'proj.p1Tag2': 'Input Validation (CRUD)',
+        'proj.p1Tag3': 'Master NIP Relations',
+        'proj.p1Tag4': 'User Acceptance Testing',
+        'proj.readCase': 'Read Full Case Study',
+        'proj.p2Cat': 'HR Visualization & Gap Analysis',
+        'proj.p2Title': 'Three-Layer Excel HR Dashboard',
+        'proj.p2Desc': 'Real-time workforce gap and fulfillment ratio mapping using standardized Raw Data, a dynamic Pivot Engine, and cross-unit interactive Slicers.',
+        'proj.p3Cat': 'Quantitative & Public Opinion Research',
+        'proj.p3Title': 'Public Opinion & Electability Survey',
+        'proj.p3Desc': '120 face-to-face respondents with 50:50 gender quota, SPSS-aligned adaptive Google Forms saving 45% team prep time, and a 79.2% accurate turnout projection.',
+        'proj.p3Meta': '120 Respondents • Multistage Sampling',
+        'proj.detail': 'Case Details',
+        'video.enableSound': 'Enable Sound',
+        'exp.eyebrow': 'Career Track',
+        'exp.heading': 'Work Experience & Contributions',
+        'exp.sub': 'Track record in data management, field research, and system engineering (2024 – Present).',
+        'exp.selectOrg': 'Select Organization for Quick Summary',
+        'exp.r1Period': 'Current Role • Aug 2026 – Present',
+        'exp.r1Org': 'Transport Policy Agency — Ministry of Transportation RI, Central Jakarta',
+        'exp.r1Pill1': '500+ Automated Records',
+        'exp.r1Pill2': '95% Faster Search',
+        'exp.r1Pill3': '90% Error Reduction',
+        'exp.r1Pill4': '3-Layer Excel Dashboard',
+        'exp.r1B1': 'Built Web SIJF from scratch (HTML, CSS, JS, Apps Script, Google Sheets) to automate <strong class="text-zinc-900 font-semibold">500+ employee records</strong> and cut team lookup time by <strong class="text-zinc-900 font-semibold">95%</strong>.',
+        'exp.r1B2': 'Reduced input errors by <strong class="text-zinc-900 font-semibold">90%</strong> via automated CRUD validation, master NIP synchronization, and scheduled triggers.',
+        'exp.r1B3': 'Designed a 3-layer Excel Dashboard (Raw Data, Pivot Engine, Dashboard) for real-time workforce gap monitoring with leadership.',
+        'exp.r2Title': 'Research Assistant Intern',
+        'exp.r2Pill1': '120 Respondents (50:50)',
+        'exp.r2Pill2': '45% Faster Data Prep',
+        'exp.r2Pill3': '79.2% Accurate Projection',
+        'exp.r2B1': 'Executed a 120-respondent quantitative survey with a 50:50 gender quota using face-to-face Multistage Random Sampling.',
+        'exp.r2B2': 'Accelerated team data processing by <strong class="text-zinc-900 font-semibold">45%</strong> via adaptive Google Forms templates aligned with SPSS variables.',
+        'exp.r2B3': 'Delivered a <strong class="text-zinc-900 font-semibold">79.2% accurate turnout projection</strong> and presented key findings in executive briefings.',
+        'exp.r3Title': 'Field Enumerator',
+        'exp.r3Pill1': '100% Data Validity',
+        'exp.r3Pill2': '30 Households (RT/KK)',
+        'exp.r3Pill3': 'Kish Grid Protocol',
+        'exp.r3B1': 'Collected primary data from 30 city-level households with <strong class="text-zinc-900 font-semibold">100% validity</strong> using multistage random sampling down to RT/KK.',
+        'exp.r3B2': 'Maintained respondent selection objectivity using standardized random selection (<strong class="text-zinc-900 font-semibold">Kish Grid</strong>) and complete field documentation.',
+        'skills.eyebrow': 'Core Competencies',
+        'skills.heading': 'Skills & Toolset',
+        'skills.sub': 'Ready to apply immediately in day-to-day operations.',
+        'skills.s1Title': 'Data Analysis & Visualization',
+        'skills.s1Sub': 'Spreadsheets & Inferential Statistics',
+        'skills.s1Desc': 'Advanced tabular data processing, classical assumption tests & OLS linear regression, and single-screen executive analytical dashboards.',
+        'skills.s2Title': 'System Engineering & Automation',
+        'skills.s2Sub': 'Web Apps & Automated Workflows',
+        'skills.s2Desc': 'Building standalone web information systems from scratch, connecting input forms to serverless cloud databases, and one-click PDF reporting.',
+        'skills.s3Title': 'Research Methodology & Policy',
+        'skills.s3Sub': 'Scientific Sampling & Administration',
+        'skills.s3Desc': 'Objective probability sampling, field validity control, primary data cleaning, and drafting policy briefs and administrative SOPs.',
+        'edu.eyebrow': 'Academic Qualifications',
+        'edu.heading': 'Education & Certifications',
+        'edu.hint': 'Click any certificate card to enlarge',
+        'edu.degree': 'Bachelor of Political Science (B.Pol.Sc.) • Aug 2022 – Jun 2026',
+        'edu.focus': 'Focus: Quantitative Research Methodology, Voter Behavior Analysis, Public Policy, and Socio-Political Data Processing.',
+        'gal.eyebrow': 'Field & Team Gallery',
+        'gal.heading': 'Work Activities & Team Collaboration',
+        'gal.viewFull': 'View Full Photo',
+        'cta.eyebrow': 'Ready to Join & Contribute',
+        'cta.heading': 'Looking for a Data Analyst, Researcher, or HR Systems Specialist?',
+        'cta.sub': 'Open to Full-time, Contract, or research project opportunities. Flexible location (Malang / Jakarta) and ready to collaborate.',
+        'cta.wa': 'Chat on WhatsApp',
+        'footer.top': 'Back to Top ↑'
+      }
+    };
+
+    function setLanguage(lang) {
+      const targetLang = (lang === 'en') ? 'en' : 'id';
+      const dict = i18nDict[targetLang];
+      document.documentElement.lang = targetLang;
+      try { localStorage.setItem('portfolio_lang', targetLang); } catch (e) {}
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key] !== undefined) el.textContent = dict[key];
+      });
+      document.querySelectorAll('[data-i18n-html]').forEach(el => {
+        const key = el.getAttribute('data-i18n-html');
+        if (dict[key] !== undefined) el.innerHTML = dict[key];
+      });
+
+      const btnId = document.getElementById('langBtnId');
+      const btnEn = document.getElementById('langBtnEn');
+      if (btnId && btnEn) {
+        if (targetLang === 'id') {
+          btnId.className = 'px-2.5 py-1 rounded-full bg-zinc-900 text-white transition-all';
+          btnEn.className = 'px-2.5 py-1 rounded-full text-zinc-600 hover:text-zinc-900 transition-all';
+        } else {
+          btnEn.className = 'px-2.5 py-1 rounded-full bg-zinc-900 text-white transition-all';
+          btnId.className = 'px-2.5 py-1 rounded-full text-zinc-600 hover:text-zinc-900 transition-all';
+        }
+      }
+    }
+
+    (function initLang() {
+      let saved = 'id';
+      try { saved = localStorage.getItem('portfolio_lang') || 'id'; } catch (e) {}
+      if (saved === 'en') setLanguage('en');
+    })();
   </script>
 
 </body>
